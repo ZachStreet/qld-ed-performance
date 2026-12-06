@@ -56,6 +56,12 @@ def main(old_path, new_path, ramping=None, strict=False):
                      f"{sum(len(d) for d in diffs.values())} changed values; new quarters: {[q[:7] for q in nq] or 'none'}.")
         for c, d in diffs.items():
             lines.append(f"  changed {c}: {len(d)} rows, e.g. {d.head(3).to_dict('records')}")
+        latest = new[new.quarter == new.quarter.max()].drop_duplicates("code")
+        added = latest[~latest.code.isin(old.code)]
+        dropped = sorted(set(old[old.quarter == old.quarter.max()].code) - set(latest.code))
+        if len(added) or dropped:
+            lines.append(f"Facilities new since previous release: "
+                         f"{added[['code', 'facility']].to_dict('records') or 'none'}; no longer reporting: {dropped or 'none'}.")
         level = "warning" if (missing or diffs) else "notice"
         annotate(level, "Check against previous release", lines)
     else:

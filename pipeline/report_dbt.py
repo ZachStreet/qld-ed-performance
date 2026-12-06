@@ -14,7 +14,7 @@ def main(path):
     print(f"dbt: {dict(count)}")
     bad = [r for r in res if r["status"] in ("fail", "error", "warn", "runtime error")]
     for r in bad:
-        name = r["unique_id"].split(".")[-2] if r["unique_id"].startswith("test.") else r["unique_id"]
+        name = r["unique_id"].split(".")[2]  # test.<project>.<name>[.<hash>]
         msg = (r.get("message") or "").replace("\n", " ")
         level = "warning" if r["status"] == "warn" else "error"
         print(f"  {r['status'].upper()}: {name}: {msg}")
