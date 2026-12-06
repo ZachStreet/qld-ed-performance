@@ -46,15 +46,28 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
-      - name: Diagnose download (temporary)
+      - name: Diagnose datastore (temporary)
         continue-on-error: true
         run: |
-          url=$(curl -s "https://www.data.qld.gov.au/api/3/action/package_show?id=emergency-departments-quarterly-data" | python -c "import json,sys; r=json.load(sys.stdin)['result']['resources']; print(next(x['url'] for x in r if x['url'].endswith('.csv')))")
-          echo "::notice title=diag url::$url"
-          out=$(curl -sS -L -o /tmp/f -D - -A "qld-ed-pipeline/1.0" "$url" 2>&1 | tr -d '\r' | head -40 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
-          echo "::notice title=diag curl::$out%0Abytes=$(wc -c < /tmp/f)"
-          out=$(python -c "import urllib.request as u; r=u.urlopen(u.Request('$url', headers={'User-Agent':'qld-ed-pipeline/1.0'})); b=r.read(); print(r.status, r.geturl(), len(b), dict(r.headers))" 2>&1 | tail -3 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
-          echo "::notice title=diag urllib::$out"
+          cat > /tmp/diag.py <<'PY'
+          import json, urllib.request as u
+          def get(url):
+              r = u.urlopen(u.Request(url, headers={"User-Agent": "qld-ed-pipeline/1.0"}), timeout=60)
+              return r.status, r.headers.get("x-amzn-waf-action"), r.read()
+          s, w, b = get("https://www.data.qld.gov.au/api/3/action/package_show?id=emergency-departments-quarterly-data")
+          res = json.loads(b)["result"]["resources"]
+          lines = [f"{r['id'][:8]} {r.get('format')} ds={r.get('datastore_active')} {r['name']}" for r in res]
+          print("::notice title=diag resources::" + "%0A".join(lines))
+          for r in res[:1] + [x for x in res if x.get("datastore_active")][:1] + [x for x in res if str(x.get("format")).lower().startswith("xls")][:1]:
+              for url in [f"https://www.data.qld.gov.au/api/3/action/datastore_search?resource_id={r['id']}&limit=2",
+                          f"https://www.data.qld.gov.au/datastore/dump/{r['id']}?format=csv"]:
+                  try:
+                      s, w, b = get(url)
+                      print(f"::notice title=diag {r['id'][:8]} {url.split('/')[-1][:30]}::status={s} waf={w} bytes={len(b)} head={b[:300]!r}".replace("%", "%25"))
+                  except Exception as e:
+                      print(f"::notice title=diag {r['id'][:8]} err::{url} {e}")
+          PY
+          python /tmp/diag.py
 
       - name: Fetch releases from data.qld.gov.au
         id: fetch
