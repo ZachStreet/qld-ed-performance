@@ -4,6 +4,8 @@ Column names and order match the original analysis's data/processed/ files.
 Usage: python pipeline/export.py [duckdb_path] [out_dir]
 """
 import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gha import report_errors, notice  # noqa: E402
 import duckdb
 
 TABLES = {
@@ -15,6 +17,7 @@ TABLES = {
 }
 
 
+@report_errors("Export")
 def main(db="data/ed.duckdb", out="data/processed"):
     os.makedirs(out, exist_ok=True)
     with duckdb.connect(db, read_only=True) as con:

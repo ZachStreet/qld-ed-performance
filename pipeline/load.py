@@ -11,6 +11,8 @@ Writes table raw.ed_quarterly (one row per source row) to the DuckDB file.
 Usage: python pipeline/load.py [raw_dir] [duckdb_path]
 """
 import glob, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gha import report_errors, notice  # noqa: E402
 import duckdb
 import pandas as pd
 
@@ -110,6 +112,7 @@ def rename_headed(df, name):
     return df
 
 
+@report_errors("Load")
 def main(raw="data/raw", db="data/ed.duckdb"):
     files = sorted(glob.glob(os.path.join(raw, "*.xls*")) + glob.glob(os.path.join(raw, "*.csv")))
     if not files:

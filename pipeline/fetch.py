@@ -8,6 +8,8 @@ writes `changed=true|false` to $GITHUB_OUTPUT when run in GitHub Actions.
 Usage: python pipeline/fetch.py [raw_dir]
 """
 import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gha import report_errors, notice  # noqa: E402
 
 PORTAL = "https://www.data.qld.gov.au"
 DATASET = "emergency-departments-quarterly-data"
@@ -53,6 +55,7 @@ def filename(r):
     return f"{r['id'][:8]}-{urllib.parse.unquote(base)}"
 
 
+@report_errors("Fetch")
 def main(raw="data/raw"):
     os.makedirs(raw, exist_ok=True)
     mpath = os.path.join(raw, "manifest.json")
@@ -88,7 +91,8 @@ def main(raw="data/raw"):
     json.dump({"dataset": f"{PORTAL}/dataset/{DATASET}", "licence": pkg.get("license_title"),
                "files": files},
               open(mpath, "w"), indent=2)
-    print(f"{len(files)} files; new={new} revised={revised} removed={gone}")
+    notice("Fetch", [f"{len(files)} data files from the portal; new: {new or 'none'}; revised: {revised or 'none'}; "
+                     f"removed: {gone or 'none'}"] + [f"{f['file']} ({f['bytes']:,} bytes)" for f in files])
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"changed={'true' if changed else 'false'}\n")
