@@ -37,7 +37,9 @@ HEADERS = {
     "percentage of patients who left after treatment commenced (%)": "left_after_tx_pct",
     "number of patients who did not wait for treatment": "dnw_n",
 }
-IGNORED_HEADERS = {"id"}  # "_id" after normalising
+# "_id" (DataStore row id, after normalising) and the traffic-light rating columns
+# some releases carry (a colour band derived from the median wait).
+IGNORED_HEADERS = {"id", "median wait traffic light"}
 MONTHS = {m: i for i, m in enumerate(
     ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"], 1)}
 
@@ -122,7 +124,12 @@ def rename_headed(df, name):
         elif k not in IGNORED_HEADERS:
             unknown.append(h)
     if unknown:
-        raise LayoutError(f"{name}: unknown column(s) {unknown}; add them to HEADERS in pipeline/load.py")
+        # Extra columns don't break anything, so they're reported, not fatal.
+        # A missing column (below) is fatal.
+        msg = f"{name}: ignoring column(s) not used by the pipeline: {unknown}"
+        print(msg)
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(f"::warning title=Unmapped columns::{msg}")
     df = df.rename(columns=mapping)
     missing = set(COLS) - set(df.columns)
     if missing:
