@@ -46,6 +46,16 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
+      - name: Diagnose download (temporary)
+        continue-on-error: true
+        run: |
+          url=$(curl -s "https://www.data.qld.gov.au/api/3/action/package_show?id=emergency-departments-quarterly-data" | python -c "import json,sys; r=json.load(sys.stdin)['result']['resources']; print(next(x['url'] for x in r if x['url'].endswith('.csv')))")
+          echo "::notice title=diag url::$url"
+          out=$(curl -sS -L -o /tmp/f -D - -A "qld-ed-pipeline/1.0" "$url" 2>&1 | tr -d '\r' | head -40 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::notice title=diag curl::$out%0Abytes=$(wc -c < /tmp/f)"
+          out=$(python -c "import urllib.request as u; r=u.urlopen(u.Request('$url', headers={'User-Agent':'qld-ed-pipeline/1.0'})); b=r.read(); print(r.status, r.geturl(), len(b), dict(r.headers))" 2>&1 | tail -3 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::notice title=diag urllib::$out"
+
       - name: Fetch releases from data.qld.gov.au
         id: fetch
         run: python pipeline/fetch.py data/raw

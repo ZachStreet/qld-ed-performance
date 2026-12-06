@@ -23,7 +23,11 @@ def get(url, tries=4):
     for i in range(tries):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                return r.read()
+                body = r.read()
+                if not body:
+                    raise IOError(f"empty response: HTTP {r.status} from {r.geturl()}; "
+                                  f"headers {dict(r.headers)}")
+                return body
         except Exception as e:  # network blips: back off and retry
             if i == tries - 1:
                 raise
