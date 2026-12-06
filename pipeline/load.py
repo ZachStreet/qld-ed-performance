@@ -3,6 +3,8 @@
 The portal's files come in two layouts:
   * Legacy (Dec 2020 .. Dec 2022): no header row, 15 fixed columns.
   * Headed (Mar 2023 ..): named columns whose spelling drifts between releases.
+Releases the pipeline can't download (Dec 2020 .. Dec 2022) come from
+data/raw/legacy/; see its README.
 This step only lines both layouts up under one set of column names and turns the
 quarter label (Excel date, "MAR 2022", "Mar-23") into a date. Every value stays as
 text; typing, cleaning and tests happen in dbt (transform/).
@@ -95,6 +97,22 @@ def read_one(path):
     return df[["source_file", "source_row", "quarter"] + [c for c in COLS if c != "quarter_raw"]]
 
 
+LEGACY_FILE = "ed_quarterly_2020-12_to_2022-12.csv"
+
+
+def read_legacy(path, covered):
+    """Rows of the Dec 2020 - Dec 2022 releases (see data/raw/legacy/README.md), for
+    quarters that no downloaded file covers."""
+    if not os.path.exists(path):
+        return None
+    df = pd.read_csv(path, dtype=str, keep_default_na=False)
+    df["quarter"] = pd.to_datetime(df["quarter"])
+    df = df[~df.quarter.isin(covered)].copy()
+    df = df.replace({"": None})
+    df["source_row"] = df.groupby("source_file").cumcount() + 1
+    return df[["source_file", "source_row", "quarter"] + [c for c in COLS if c != "quarter_raw"]]
+
+
 def rename_headed(df, name):
     mapping, unknown = {}, []
     for h in df.columns:
@@ -115,9 +133,12 @@ def rename_headed(df, name):
 @report_errors("Load")
 def main(raw="data/raw", db="data/ed.duckdb"):
     files = sorted(glob.glob(os.path.join(raw, "*.xls*")) + glob.glob(os.path.join(raw, "*.csv")))
-    if not files:
+    if not files and not os.path.exists(os.path.join(raw, "legacy", LEGACY_FILE)):
         sys.exit(f"no raw files in {raw}; run pipeline/fetch.py first")
     df = pd.concat([read_one(f) for f in files], ignore_index=True)
+    legacy = read_legacy(os.path.join(raw, "legacy", LEGACY_FILE), set(df.quarter))
+    if legacy is not None:
+        df = pd.concat([legacy, df], ignore_index=True)
     os.makedirs(os.path.dirname(db) or ".", exist_ok=True)
     with duckdb.connect(db) as con:
         con.execute("create schema if not exists raw")

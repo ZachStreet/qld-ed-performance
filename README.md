@@ -20,9 +20,10 @@ This analysis now runs as a scheduled data pipeline. Every week GitHub Actions c
 
 ```
 data.qld.gov.au (CKAN API)
-   │  pipeline/fetch.py     download every release, record SHA-256 in data/raw/manifest.json
+   │  pipeline/fetch.py     pull every release via the DataStore API, record SHA-256 in data/raw/manifest.json
    ▼
-data/raw/                   unchanged source files (.xls, .xlsx, .csv)
+data/raw/                   source files as published (DataStore CSV dumps, Mar 2023 on)
+data/raw/legacy/            Dec 2020 – Dec 2022 rows (those files can't be downloaded automatically)
    │  pipeline/load.py      line up the two file layouts, parse quarter labels → raw.ed_quarterly
    ▼
 DuckDB  ──  dbt (transform/)
