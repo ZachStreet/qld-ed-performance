@@ -14,18 +14,49 @@ Is the fall in the 4-hour rate caused by more patients, sicker patients, or some
 
 Queensland Health, *Emergency departments – quarterly data*, via [data.qld.gov.au](https://www.data.qld.gov.au/dataset/emergency-departments-quarterly-data). Each file gives, per hospital and triage category: attendances, % seen within the recommended time, median wait, % admitted, % of admissions within 4 hours, % of ED stays within 4 hours, and patients who left before or during treatment.
 
+## Automated pipeline
+
+This analysis now runs as a scheduled data pipeline. Every week GitHub Actions checks the Queensland Health portal; when a new quarterly release (or a revision of an old one) appears, it rebuilds everything and commits the refreshed data and figures.
+
+```
+data.qld.gov.au (CKAN API)
+   │  pipeline/fetch.py     download every release, record SHA-256 in data/raw/manifest.json
+   ▼
+data/raw/                   unchanged source files (.xls, .xlsx, .csv)
+   │  pipeline/load.py      line up the two file layouts, parse quarter labels → raw.ed_quarterly
+   ▼
+DuckDB  ──  dbt (transform/)
+   │  staging   stg_ed_quarterly      type casting; '-', blanks and notes → null
+   │  marts     fct_ed_quarterly      tidy table, one canonical name per hospital
+   │            statewide, major_eds, major_eds_summary
+   │  tests     32 data tests (below); any failure stops the run before anything is published
+   ▼
+pipeline/export.py → data/processed/*.csv,  src/make_figures.py → figures/
+pipeline/verify.py → every previously published value checked against the new build
+```
+
+**Data tests that gate every release:**
+- Hospitals' attendances add up exactly to the statewide total Queensland Health publishes (code 99999), for every quarter and triage category.
+- Triage categories 1–5 add up exactly to each facility's ALL row.
+- One row per facility, quarter and triage category; six rows per facility-quarter; no missing quarter in the series.
+- Percentages within 0–100, counts and waits non-negative; all 26 major EDs present every quarter.
+- The headline figures in this README (74.1% → 55.8%, 69.5% → 46.8%, 312,547 → 380,873, Princess Alexandra 30.2%) still come out the same.
+- Warnings (don't block): the number of reporting facilities changes, or the newest quarter is over 9 months old.
+
+A failed scheduled run opens a GitHub issue. The figures and CSVs update automatically; the numbers quoted in the text below are from the Sep 2025 analysis.
+
 ## Method
 
-1. **Ingest** (`src/ingest.py`). The files aren't consistent:
+1. **Ingest** (`pipeline/load.py` and `transform/models/staging/`). The files aren't consistent:
    - Dec 2020 – Dec 2022 files have **no header row** and a **different column order** (median wait comes before % seen on time).
    - Mar 2023 onward have named headers that drift (`Triage Category` vs `Triage_Category`, a byte-order mark, an `_id` column, zero-padded hospital codes).
    - Quarter labels arrive as Excel dates, `MAR 2022` and `Mar-23`.
    - Missing values appear as `-`, blanks or text notes.
 
    The script maps both layouts to one schema, parses every quarter format, converts missing values to nulls, and gives each hospital code one canonical name.
-2. **Validate.** Every quarter must have 630 rows (105 hospitals × 5 triage categories plus an all-categories row), the same 105 hospital codes, and no duplicates. All 20 pass.
-3. **Store** one tidy table as CSV and SQLite (`data/processed/`).
-4. **Analyse** statewide trends, the triage mix, and the 26 major EDs (the 26 busiest, which match Queensland Health's "top 26" reporting hospitals), weighting by attendances.
+2. **Validate.** The dbt tests above. In the Sep 2025 analysis every quarter had 630 rows (105 hospitals × 5 triage categories plus an all-categories row).
+3. **Store** one tidy table in DuckDB and as CSV (`data/processed/`).
+4. **Analyse** statewide trends, the triage mix, and the 26 major EDs (Queensland Health's "top 26" reporting hospitals, fixed in `transform/seeds/major_ed_hospitals.csv`), weighting by attendances.
 5. **Context.** Each trend is matched against the policy changes and events in `data/policy_events.csv`.
 
 ## Findings
@@ -65,25 +96,28 @@ Queensland Health, *Emergency departments – quarterly data*, via [data.qld.gov
 
 - Quarterly aggregates only: no patient-level data, so findings are associations, not causes.
 - Clinics that take diverted patients aren't in this dataset.
-- Ends at Sep 2025; newer quarters have since been released.
+- The written findings cover Dec 2020 to Sep 2025; the data and figures extend as new quarters are released.
 
 ## Run it
 
 ```bash
 pip install -r requirements.txt
-# put the raw files in data/raw/ (see data/raw/README.md)
-python src/ingest.py data/raw data/processed
-python src/build_outputs.py
+python pipeline/fetch.py data/raw                       # download releases
+python pipeline/load.py data/raw data/ed.duckdb         # raw files -> DuckDB
+dbt build --project-dir transform --profiles-dir transform   # models + data tests
+python pipeline/export.py data/ed.duckdb data/processed
 python src/make_figures.py
 ```
 
 ## Repository
 
 ```
-src/ingest.py         clean + merge the 20 raw files, validate
-src/build_outputs.py  statewide and major-ED summary tables
+.github/workflows/    weekly pipeline: fetch, load, dbt build, verify, commit
+pipeline/             fetch, load, export, verify, dbt result reporting
+transform/            dbt project: staging and mart models, seeds, data tests
 src/make_figures.py   the figures in this README
-data/processed/       tidy CSV, SQLite, summary tables
+data/raw/             mirrored source files + manifest.json
+data/processed/       tidy CSV and summary tables (qld-ramping reuses major_eds.csv)
 data/policy_events.csv policy and data-event timeline
 figures/              charts
 ```

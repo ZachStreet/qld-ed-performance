@@ -1,0 +1,114 @@
+name: ED data pipeline
+
+# Checks the Queensland Health open-data portal every week. When a new quarterly
+# release (or a revision) appears, it rebuilds the DuckDB warehouse, runs the dbt
+# data tests, and commits the refreshed CSVs and figures to main. Pull requests
+# run the same build against live data but never commit.
+on:
+  schedule:
+    - cron: "0 21 * * 1"   # Mondays 21:00 UTC = Tuesdays 07:00 Brisbane
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/**"
+      - "transform/**"
+      - "src/**"
+      - "requirements.txt"
+      - ".github/workflows/pipeline.yml"
+
+permissions:
+  contents: write   # commit refreshed data
+  issues: write     # open an issue when a scheduled run fails
+
+concurrency:
+  group: ed-pipeline-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  DBT_SEND_ANONYMOUS_USAGE_STATS: "false"
+  DUCKDB_PATH: ${{ github.workspace }}/data/ed.duckdb
+  RAMPING_EXTRACT: https://raw.githubusercontent.com/ZachStreet/qld-ramping/main/data/raw/ed_quarterly_all_triage_2023-03_to_2026-06.csv
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Fetch releases from data.qld.gov.au
+        id: fetch
+        run: python pipeline/fetch.py data/raw
+
+      - name: Load raw files into DuckDB
+        run: python pipeline/load.py data/raw "$DUCKDB_PATH"
+
+      - name: dbt build (models + data tests)
+        run: dbt build --project-dir transform --profiles-dir transform
+
+      - name: Report dbt results
+        if: always()
+        run: python pipeline/report_dbt.py transform/target/run_results.json
+
+      - name: Export CSVs
+        run: python pipeline/export.py "$DUCKDB_PATH" build
+
+      - name: Verify against previous release and independent extract
+        run: >
+          python pipeline/verify.py ${{ github.event_name == 'pull_request' && '--strict' || '' }}
+          data/processed/ed_quarterly_tidy.csv build/ed_quarterly_tidy.csv "$RAMPING_EXTRACT"
+
+      - name: Publish outputs and redraw figures
+        run: |
+          cp build/*.csv data/processed/
+          python src/make_figures.py
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pipeline-output
+          path: |
+            data/processed/
+            data/raw/manifest.json
+            figures/
+            transform/target/run_results.json
+          if-no-files-found: ignore
+
+      - name: Commit refreshed data
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          git add data/raw data/processed figures
+          if git diff --cached --quiet; then
+            echo "No change in data."
+            exit 0
+          fi
+          latest=$(tail -n 1 data/processed/statewide.csv | cut -d, -f2)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: refresh from Queensland Health ED release (latest quarter: ${latest})"
+          git push
+
+      - name: Open an issue if the scheduled run failed
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ -z "$(gh issue list --label pipeline-failure --state open --json number --jq '.[].number')" ]; then
+            gh label create pipeline-failure --color B60205 --force
+            gh issue create --label pipeline-failure \
+              --title "ED pipeline failed on $(date -u +%F)" \
+              --body "The scheduled run failed: $url. Likely a format change in a new Queensland Health release; see the run's annotations."
+          else
+            echo "An open pipeline-failure issue already exists."
+          fi

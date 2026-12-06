@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    description: Raw rows from Queensland Health's quarterly ED files, loaded as text by pipeline/load.py.
+    tables:
+      - name: ed_quarterly
+        columns:
+          - name: source_file
+            data_tests: [not_null]
+          - name: quarter
+            data_tests: [not_null]

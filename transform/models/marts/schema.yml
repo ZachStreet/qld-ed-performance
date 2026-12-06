@@ -1,0 +1,69 @@
+version: 2
+
+models:
+  - name: fct_ed_quarterly
+    description: Tidy ED performance, one row per facility, quarter and triage category.
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [quarter, code, triage]
+    columns:
+      - name: code
+        data_tests: [not_null]
+      - name: facility
+        data_tests: [not_null]
+      - name: quarter
+        data_tests: [not_null]
+      - name: triage
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['1', '2', '3', '4', '5', 'ALL']
+      - name: attendances
+        data_tests:
+          - not_null
+          - in_range: {arguments: {min: 0}}
+      - name: left_after_tx_n
+        data_tests: [{in_range: {arguments: {min: 0}}}]
+      - name: dnw_n
+        data_tests: [{in_range: {arguments: {min: 0}}}]
+      - name: median_wait_min
+        data_tests: [{in_range: {arguments: {min: 0, max: 1440}}}]
+      - name: seen_in_time_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+      - name: admitted_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+      - name: admit_within_4h_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+      - name: stay_within_4h_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+      - name: left_after_tx_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+      - name: dnw_pct
+        data_tests: [{in_range: {arguments: {min: 0, max: 100}}}]
+
+  - name: statewide
+    columns:
+      - name: quarter
+        data_tests: [unique, not_null]
+      - name: attendances
+        data_tests: [not_null]
+
+  - name: major_eds
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [quarter, facility]
+
+  - name: major_eds_summary
+    columns:
+      - name: quarter
+        data_tests: [unique]
+      - name: hospitals
+        description: Must be 26 in every quarter; a missing major ED would silently change the series.
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [26]
+                quote: false

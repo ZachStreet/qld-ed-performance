@@ -1,0 +1,7 @@
+qld_ed:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', '../data/ed.duckdb') }}"
+      threads: 4

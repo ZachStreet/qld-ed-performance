@@ -2,5 +2,10 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-data/raw/*
-!data/raw/README.md
+data/*.duckdb
+data/*.duckdb.wal
+build/
+transform/target/
+transform/logs/
+transform/dbt_packages/
+logs/
