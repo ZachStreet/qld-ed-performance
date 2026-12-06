@@ -1,0 +1,202 @@
+{
+  "dataset": "https://www.data.qld.gov.au/dataset/emergency-departments-quarterly-data",
+  "licence": "Creative Commons Attribution 4.0",
+  "files": [
+    {
+      "file": "2fb4b0d7-ed_hosp_dec25.csv",
+      "resource_id": "2fb4b0d7-56e3-498e-8219-5334e0a898f3",
+      "name": "December 2025 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/2fb4b0d7-56e3-498e-8219-5334e0a898f3/download/ed_hosp_dec25.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/2fb4b0d7-56e3-498e-8219-5334e0a898f3?format=csv",
+      "last_modified": "2026-11-01T23:43:42.845714",
+      "bytes": 43220,
+      "sha256": "a6a457a7124822faa68196f1c4e90f7aa412a51cb0844c76fd955ea42733c27d"
+    },
+    {
+      "file": "3dbe0fc7-ed_hospmar23.csv",
+      "resource_id": "3dbe0fc7-6243-41c5-9fa1-9bbfbac125ef",
+      "name": "March 2023 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/3dbe0fc7-6243-41c5-9fa1-9bbfbac125ef/download/ed_hospmar23.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/3dbe0fc7-6243-41c5-9fa1-9bbfbac125ef?format=csv",
+      "last_modified": "2026-11-01T23:43:42.886961",
+      "bytes": 43671,
+      "sha256": "d6d4d384db5525b9b4f1f314318e7fdeff676fa769384aab2c76a88c5b05a2e1"
+    },
+    {
+      "file": "400c41fe-ed_quarterlysep23.csv",
+      "resource_id": "400c41fe-9112-4023-aec3-c906393abd14",
+      "name": "September 2023 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/400c41fe-9112-4023-aec3-c906393abd14/download/ed_quarterlysep23.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/400c41fe-9112-4023-aec3-c906393abd14?format=csv",
+      "last_modified": "2026-11-01T23:43:42.879111",
+      "bytes": 43651,
+      "sha256": "d08ae43fa8b7a945557d322cedcc81bfac86ac58bd08fcaa2f71fd9043bbe976"
+    },
+    {
+      "file": "5ff94eab-ed_hosp_mar25.csv",
+      "resource_id": "5ff94eab-e75d-4166-b80a-98b73262f971",
+      "name": "March 2025 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/5ff94eab-e75d-4166-b80a-98b73262f971/download/ed_hosp_mar25.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/5ff94eab-e75d-4166-b80a-98b73262f971?format=csv",
+      "last_modified": "2026-11-01T23:43:42.856825",
+      "bytes": 43023,
+      "sha256": "d7df88bc2b493dadc5ccc8ece1a01a669eb54631847126303e93657f56b98e12"
+    },
+    {
+      "file": "81455b62-ed_hosp_dec24.csv",
+      "resource_id": "81455b62-578a-441a-a7dd-830dc2634cba",
+      "name": "December 2024 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/81455b62-578a-441a-a7dd-830dc2634cba/download/ed_hosp_dec24.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/81455b62-578a-441a-a7dd-830dc2634cba?format=csv",
+      "last_modified": "2026-11-01T23:43:42.860479",
+      "bytes": 43069,
+      "sha256": "b5fc2067689fb8320499c148e60ea506c6fcbab4ac91ee5cf57c86a10f8c3f69"
+    },
+    {
+      "file": "a0a98a66-ed_hosp_mar26.csv",
+      "resource_id": "a0a98a66-145d-49ce-a9cc-2b69cceee364",
+      "name": "March 2026 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/a0a98a66-145d-49ce-a9cc-2b69cceee364/download/ed_hosp_mar26.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/a0a98a66-145d-49ce-a9cc-2b69cceee364?format=csv",
+      "last_modified": "2026-11-01T23:43:42.841929",
+      "bytes": 43208,
+      "sha256": "7c904b277edc616070f4ec9fc7b19471c372265a9a60a49c1e507e073607d427"
+    },
+    {
+      "file": "a9634f60-ed_hosp_sep25.csv",
+      "resource_id": "a9634f60-dd88-4d40-8e80-efaf9b6135c5",
+      "name": "September 2025 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/a9634f60-dd88-4d40-8e80-efaf9b6135c5/download/ed_hosp_sep25.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/a9634f60-dd88-4d40-8e80-efaf9b6135c5?format=csv",
+      "last_modified": "2026-11-01T23:43:42.849471",
+      "bytes": 43179,
+      "sha256": "b68261ddca47057dcea9725532558eb5ba79023a5d909288a1eba1f52ef5787a"
+    },
+    {
+      "file": "adfe4a98-ed_hosp_sep24.csv",
+      "resource_id": "adfe4a98-a479-4c1e-a34b-1050a6386ff4",
+      "name": "September 2024 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/adfe4a98-a479-4c1e-a34b-1050a6386ff4/download/ed_hosp_sep24.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/adfe4a98-a479-4c1e-a34b-1050a6386ff4?format=csv",
+      "last_modified": "2026-11-01T23:43:42.864184",
+      "bytes": 45377,
+      "sha256": "d90287cac7df59706c445505eeafffa9d8fca926224d43c3fde782685526f385"
+    },
+    {
+      "file": "bbdbdee1-open-data-ed_quarterlyjune23.csv",
+      "resource_id": "bbdbdee1-5ced-4f91-abec-52c33b8928bb",
+      "name": "June 2023 - Emergency Department Open Data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/bbdbdee1-5ced-4f91-abec-52c33b8928bb/download/open-data-ed_quarterlyjune23.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/bbdbdee1-5ced-4f91-abec-52c33b8928bb?format=csv",
+      "last_modified": "2026-11-01T23:43:42.882982",
+      "bytes": 43884,
+      "sha256": "9626dfab5bd7caebfab4aa957b32d700cbbdff787e3777e7e765e381954c0e10"
+    },
+    {
+      "file": "ccffa9b4-ed_hosp_jun26.csv",
+      "resource_id": "ccffa9b4-0458-4642-abc0-6982c614799b",
+      "name": "June 2026 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/ccffa9b4-0458-4642-abc0-6982c614799b/download/ed_hosp_jun26.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/ccffa9b4-0458-4642-abc0-6982c614799b?format=csv",
+      "last_modified": "2026-11-01T23:43:42.838204",
+      "bytes": 43609,
+      "sha256": "4f471291b14446a8e34a200dac5e726df6d34c9b50ce99c716f720e3d9e2e3a8"
+    },
+    {
+      "file": "ce4b7a8c-ed_hosp-mar24.csv",
+      "resource_id": "ce4b7a8c-11bd-489b-bf55-fc0872dc540f",
+      "name": "March 2024 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/ce4b7a8c-11bd-489b-bf55-fc0872dc540f/download/ed_hosp-mar24.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/ce4b7a8c-11bd-489b-bf55-fc0872dc540f?format=csv",
+      "last_modified": "2026-11-01T23:43:42.871597",
+      "bytes": 45234,
+      "sha256": "cfad385bc8b0001c9e1a3690a0101ca37477d7f56464389a01cfceedeeea9373"
+    },
+    {
+      "file": "e634fc0f-ed_hosp_jun25.csv",
+      "resource_id": "e634fc0f-c77d-45bc-8196-5a983ddcffdd",
+      "name": "June 2025 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/e634fc0f-c77d-45bc-8196-5a983ddcffdd/download/ed_hosp_jun25.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/e634fc0f-c77d-45bc-8196-5a983ddcffdd?format=csv",
+      "last_modified": "2026-11-01T23:43:42.853151",
+      "bytes": 43150,
+      "sha256": "f788478a1920a7929fba300c8ec0361f7a557200726080a09bf097c3f3451330"
+    },
+    {
+      "file": "f1229647-ed_hosp_jun24.csv",
+      "resource_id": "f1229647-ac37-43d5-91ba-092a6f59152c",
+      "name": "June 2024 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/f1229647-ac37-43d5-91ba-092a6f59152c/download/ed_hosp_jun24.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/f1229647-ac37-43d5-91ba-092a6f59152c?format=csv",
+      "last_modified": "2026-11-01T23:43:42.867864",
+      "bytes": 43101,
+      "sha256": "05083bec4f397aee1f0c886013dcf91b056040bbfeafd1f4724f8afa16b6679e"
+    },
+    {
+      "file": "fff38b0c-ed_hosp-dec23.csv",
+      "resource_id": "fff38b0c-b6c3-4b73-8c4c-c43dd0d9797d",
+      "name": "December 2023 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/fff38b0c-b6c3-4b73-8c4c-c43dd0d9797d/download/ed_hosp-dec23.csv",
+      "fetched_from": "https://www.data.qld.gov.au/datastore/dump/fff38b0c-b6c3-4b73-8c4c-c43dd0d9797d?format=csv",
+      "last_modified": "2026-11-01T23:43:42.875272",
+      "bytes": 43842,
+      "sha256": "10f7eedb5382896bbd5eb0f7bb536816b0708d421af164967544656a1fbd758a"
+    }
+  ],
+  "not_downloadable": [
+    {
+      "file": "1748d848-dec20.xls",
+      "name": "December 2020 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/1748d848-5e47-49af-b41a-5d5134b992b7/download/dec20.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/1748d848-5e47-49af-b41a-5d5134b992b7/download/dec20.xls"
+    },
+    {
+      "file": "5c2b0fcf-dec21.xls",
+      "name": "December 2021 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/5c2b0fcf-bfe6-4f10-9f69-09da59c2246c/download/dec21.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/5c2b0fcf-bfe6-4f10-9f69-09da59c2246c/download/dec21.xls"
+    },
+    {
+      "file": "5c592193-mar21.xls",
+      "name": "March 2021 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/5c592193-0596-4a36-83e8-28d84236d927/download/mar21.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/5c592193-0596-4a36-83e8-28d84236d927/download/mar21.xls"
+    },
+    {
+      "file": "660aec6a-edquarterly1jun22.xls",
+      "name": "June 2022 - Emergency Department Open Data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/660aec6a-c45e-446e-b1ce-698bbbec8a41/download/edquarterly1jun22.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/660aec6a-c45e-446e-b1ce-698bbbec8a41/download/edquarterly1jun22.xls"
+    },
+    {
+      "file": "70c3d72b-jun21.xls",
+      "name": "June 2021 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/70c3d72b-9e21-4233-9917-b923808f3ba5/download/jun21.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/70c3d72b-9e21-4233-9917-b923808f3ba5/download/jun21.xls"
+    },
+    {
+      "file": "ca781f6d-dec22.xlsx",
+      "name": "December 2022 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/ca781f6d-e7ee-41bc-896a-4bc0009d2efc/download/dec22.xlsx",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/ca781f6d-e7ee-41bc-896a-4bc0009d2efc/download/dec22.xlsx"
+    },
+    {
+      "file": "d1ccb552-open-data-ed_quarterly1sep22.csv",
+      "name": "September 2022 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/d1ccb552-3d18-4581-a2b6-70c6f8c73ada/download/open-data-ed_quarterly1sep22.csv",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/d1ccb552-3d18-4581-a2b6-70c6f8c73ada/download/open-data-ed_quarterly1sep22.csv"
+    },
+    {
+      "file": "dfa3aa9d-edquarterly1mar22.xls",
+      "name": "March 2022 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/dfa3aa9d-9189-49cc-ab9c-fb8bb93c931b/download/edquarterly1mar22.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/dfa3aa9d-9189-49cc-ab9c-fb8bb93c931b/download/edquarterly1mar22.xls"
+    },
+    {
+      "file": "e826ee7d-sep21.xls",
+      "name": "September 2021 - Emergency Department Open data",
+      "url": "https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/e826ee7d-8253-4aa8-b9de-730925e0bf2a/download/sep21.xls",
+      "reason": "bot challenge (HTTP 202) at https://www.data.qld.gov.au/dataset/aa3844e0-1b00-4f7b-be91-ef9fb7592c65/resource/e826ee7d-8253-4aa8-b9de-730925e0bf2a/download/sep21.xls"
+    }
+  ]
+}
