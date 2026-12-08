@@ -1,0 +1,630 @@
+1,Mater Hospital Brisbane Public,SEP 2022,1,71,16,0,100,92,37,37,0,0,0,0
+1,Mater Hospital Brisbane Public,SEP 2022,2,1873,-8,11,48,56,34,44,50,3,15,1
+1,Mater Hospital Brisbane Public,SEP 2022,3,5210,-9,50,36,46,25,39,144,3,186,4
+1,Mater Hospital Brisbane Public,SEP 2022,4,3932,4,53,54,22,32,60,173,4,271,7
+1,Mater Hospital Brisbane Public,SEP 2022,5,679,5,48,83,7,49,78,31,5,84,12
+1,Mater Hospital Brisbane Public,SEP 2022,ALL,11765,-4,43,47,38,29,49,398,3,556,5
+4,The Prince Charles Hospital,SEP 2022,1,175,35,0,100,83,46,45,1,1,1,1
+4,The Prince Charles Hospital,SEP 2022,2,4803,17,9,60,62,34,44,47,1,14,0
+4,The Prince Charles Hospital,SEP 2022,3,12351,4,41,42,39,25,44,294,2,453,4
+4,The Prince Charles Hospital,SEP 2022,4,9414,-2,46,59,12,36,75,250,3,582,6
+4,The Prince Charles Hospital,SEP 2022,5,1492,-89,16,90,34,94,89,38,3,94,6
+4,The Prince Charles Hospital,SEP 2022,ALL,28235,-28,31,54,34,33,57,630,2,1144,4
+11,Princess Alexandra Hospital,SEP 2022,1,682,0,1,100,92,53,53,0,0,0,0
+11,Princess Alexandra Hospital,SEP 2022,2,4500,4,14,42,72,33,35,91,2,32,1
+11,Princess Alexandra Hospital,SEP 2022,3,8116,6,27,54,54,32,36,472,6,143,2
+11,Princess Alexandra Hospital,SEP 2022,4,2967,-16,26,83,27,28,45,278,9,104,4
+11,Princess Alexandra Hospital,SEP 2022,5,906,-43,24,97,19,50,63,87,10,59,7
+11,Princess Alexandra Hospital,SEP 2022,ALL,17171,-4,22,59,54,34,39,928,5,338,2
+15,Ipswich Hospital,SEP 2022,1,243,45,0,100,79,15,16,4,2,0,0
+15,Ipswich Hospital,SEP 2022,2,4722,1,15,35,58,27,33,265,6,25,1
+15,Ipswich Hospital,SEP 2022,3,9659,1,38,42,38,22,39,1049,11,410,4
+15,Ipswich Hospital,SEP 2022,4,4023,12,40,64,18,27,59,381,9,326,8
+15,Ipswich Hospital,SEP 2022,5,542,19,38,83,7,35,70,53,10,73,13
+15,Ipswich Hospital,SEP 2022,ALL,19189,4,30,46,39,24,42,1752,9,834,4
+16,Redcliffe Hospital,SEP 2022,1,108,42,0,100,72,33,37,1,1,0,0
+16,Redcliffe Hospital,SEP 2022,2,2499,12,7,70,58,36,48,50,2,7,0
+16,Redcliffe Hospital,SEP 2022,3,8491,6,30,51,41,22,36,602,7,361,4
+16,Redcliffe Hospital,SEP 2022,4,5147,-9,38,68,19,28,54,375,7,405,8
+16,Redcliffe Hospital,SEP 2022,5,1033,-84,34,88,4,44,84,28,3,66,6
+16,Redcliffe Hospital,SEP 2022,ALL,17278,-23,26,61,35,27,46,1056,6,839,5
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,1,142,-25,1,100,70,25,34,3,2,0,0
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,2,2886,-2,7,74,67,47,51,84,3,1,0
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,3,8835,14,21,60,42,32,40,1177,13,168,2
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,4,3646,-8,33,69,16,41,57,540,15,156,4
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,5,191,-18,53,84,8,56,76,34,18,14,7
+22,Queen Elizabeth II Jubilee Hospital,SEP 2022,ALL,15700,4,17,65,41,37,46,1838,12,339,2
+28,Redland Hospital,SEP 2022,1,178,14,0,100,61,24,29,1,1,0,0
+28,Redland Hospital,SEP 2022,2,2677,2,8,67,52,49,55,41,2,8,0
+28,Redland Hospital,SEP 2022,3,7631,1,19,63,31,41,56,171,2,213,3
+28,Redland Hospital,SEP 2022,4,3650,2,23,74,9,50,79,65,2,182,5
+28,Redland Hospital,SEP 2022,5,393,15,28,93,5,39,89,6,2,21,5
+28,Redland Hospital,SEP 2022,ALL,14529,2,15,68,29,44,62,284,2,424,3
+29,Logan Hospital,SEP 2022,1,320,24,0,100,81,35,38,4,1,0,0
+29,Logan Hospital,SEP 2022,2,7685,6,11,50,62,51,49,342,4,49,1
+29,Logan Hospital,SEP 2022,3,12515,1,28,53,43,43,46,1226,10,427,3
+29,Logan Hospital,SEP 2022,4,4189,-22,29,70,17,39,57,465,11,286,7
+29,Logan Hospital,SEP 2022,5,550,-17,30,83,7,72,72,61,11,80,15
+29,Logan Hospital,SEP 2022,ALL,25259,-3,20,56,44,46,49,2098,8,842,3
+30,Caboolture Hospital,SEP 2022,1,72,50,0,100,71,22,29,1,1,0,0
+30,Caboolture Hospital,SEP 2022,2,3349,3,10,54,51,27,37,176,5,23,1
+30,Caboolture Hospital,SEP 2022,3,8614,-2,25,58,35,22,42,1002,12,296,3
+30,Caboolture Hospital,SEP 2022,4,3284,8,24,83,15,30,65,348,11,170,5
+30,Caboolture Hospital,SEP 2022,5,244,-3,24,94,7,76,82,35,14,25,10
+30,Caboolture Hospital,SEP 2022,ALL,15563,1,20,63,34,25,46,1562,10,514,3
+32,Sunshine Coast University Hospital,SEP 2022,1,196,10,0,100,79,43,44,4,2,0,0
+32,Sunshine Coast University Hospital,SEP 2022,2,4693,8,8,70,62,37,44,57,1,1,0
+32,Sunshine Coast University Hospital,SEP 2022,3,11215,9,15,72,46,33,47,303,3,142,1
+32,Sunshine Coast University Hospital,SEP 2022,4,5742,-4,24,78,18,41,68,301,5,180,3
+32,Sunshine Coast University Hospital,SEP 2022,5,649,12,31,93,5,55,80,35,5,32,5
+32,Sunshine Coast University Hospital,SEP 2022,ALL,22495,5,13,74,41,35,53,700,3,355,2
+41,Beaudesert Hospital,SEP 2022,1,14,0,1,100,29,25,50,0,0,0,0
+41,Beaudesert Hospital,SEP 2022,2,513,16,6,80,10,14,65,12,2,1,0
+41,Beaudesert Hospital,SEP 2022,3,1252,16,9,93,5,11,80,35,3,17,1
+41,Beaudesert Hospital,SEP 2022,4,1673,-4,7,97,3,19,87,72,4,74,4
+41,Beaudesert Hospital,SEP 2022,5,410,-2,5,99,3,69,94,11,3,21,5
+41,Beaudesert Hospital,SEP 2022,ALL,3862,5,7,93,5,18,83,130,3,113,3
+42,Boonah Hospital,SEP 2022,1,6,200,0,100,0,-,67,1,17,0,0
+42,Boonah Hospital,SEP 2022,2,80,-19,0,93,15,83,81,1,1,0,0
+42,Boonah Hospital,SEP 2022,3,309,5,0,98,9,83,88,2,1,3,1
+42,Boonah Hospital,SEP 2022,4,378,-2,0,99,3,82,94,1,0,6,2
+42,Boonah Hospital,SEP 2022,5,122,56,0,100,7,100,95,0,0,3,2
+42,Boonah Hospital,SEP 2022,ALL,895,4,0,98,7,85,91,5,1,12,1
+43,Caloundra Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+43,Caloundra Hospital,SEP 2022,2,87,64,6,77,0,-,100,0,0,1,1
+43,Caloundra Hospital,SEP 2022,3,332,77,17,80,0,-,100,1,0,3,1
+43,Caloundra Hospital,SEP 2022,4,3352,89,31,76,0,-,99,9,0,91,3
+43,Caloundra Hospital,SEP 2022,5,793,4,27,96,0,-,100,4,1,25,3
+43,Caloundra Hospital,SEP 2022,ALL,4564,64,27,79,0,-,99,14,0,120,3
+44,Esk Hospital,SEP 2022,1,3,0,0,100,0,-,67,0,0,0,0
+44,Esk Hospital,SEP 2022,2,101,-13,0,94,35,86,76,4,4,0,0
+44,Esk Hospital,SEP 2022,3,194,-9,0,95,18,79,75,3,2,1,1
+44,Esk Hospital,SEP 2022,4,306,5,0,97,6,63,88,5,2,4,1
+44,Esk Hospital,SEP 2022,5,80,-17,0,100,1,0,98,2,3,4,5
+44,Esk Hospital,SEP 2022,ALL,684,-5,0,96,13,78,83,14,2,9,1
+45,Gatton Hospital,SEP 2022,1,3,-63,0,100,0,-,100,0,0,0,0
+45,Gatton Hospital,SEP 2022,2,196,-2,3,81,17,76,78,4,2,0,0
+45,Gatton Hospital,SEP 2022,3,775,20,8,83,9,68,84,8,1,20,3
+45,Gatton Hospital,SEP 2022,4,933,-6,11,91,3,66,91,11,1,39,4
+45,Gatton Hospital,SEP 2022,5,322,9,15,98,1,50,92,2,1,26,8
+45,Gatton Hospital,SEP 2022,ALL,2229,4,9,88,6,69,88,25,1,85,4
+46,Kilcoy Hospital,SEP 2022,1,2,0,0,100,0,-,100,0,0,0,0
+46,Kilcoy Hospital,SEP 2022,2,74,45,0,91,15,73,65,2,3,0,0
+46,Kilcoy Hospital,SEP 2022,3,175,9,0,89,14,68,75,2,1,3,2
+46,Kilcoy Hospital,SEP 2022,4,276,-6,0,94,7,79,88,2,1,4,1
+46,Kilcoy Hospital,SEP 2022,5,225,-6,5,99,1,50,97,2,1,6,3
+46,Kilcoy Hospital,SEP 2022,ALL,752,1,0,94,8,72,86,8,1,13,2
+47,Laidley Hospital,SEP 2022,1,7,-50,0,100,14,0,43,0,0,0,0
+47,Laidley Hospital,SEP 2022,2,326,-11,0,88,9,73,72,14,4,6,2
+47,Laidley Hospital,SEP 2022,3,504,-12,0,91,7,73,78,9,2,10,2
+47,Laidley Hospital,SEP 2022,4,536,3,0,94,4,52,85,8,1,34,6
+47,Laidley Hospital,SEP 2022,5,254,8,0,99,6,53,89,3,1,17,7
+47,Laidley Hospital,SEP 2022,ALL,1627,-5,0,92,6,65,80,34,2,67,4
+48,Maleny Hospital,SEP 2022,1,8,33,0,100,13,100,88,1,13,0,0
+48,Maleny Hospital,SEP 2022,2,134,22,2,88,25,85,86,2,1,2,1
+48,Maleny Hospital,SEP 2022,3,311,16,10,84,13,79,89,7,2,2,1
+48,Maleny Hospital,SEP 2022,4,462,32,15,93,4,65,96,1,0,7,2
+48,Maleny Hospital,SEP 2022,5,277,-7,17,98,1,75,97,2,1,3,1
+48,Maleny Hospital,SEP 2022,ALL,1192,16,10,91,8,79,93,13,1,14,1
+49,Nambour Hospital,SEP 2022,1,42,-5,0,100,31,31,33,0,0,0,0
+49,Nambour Hospital,SEP 2022,2,2169,2,8,75,32,49,54,21,1,5,0
+49,Nambour Hospital,SEP 2022,3,6168,11,14,76,27,35,53,179,3,69,1
+49,Nambour Hospital,SEP 2022,4,5249,-3,20,81,7,40,81,141,3,167,3
+49,Nambour Hospital,SEP 2022,5,852,49,18,94,1,70,95,11,1,50,6
+49,Nambour Hospital,SEP 2022,ALL,14480,6,14,79,19,39,66,352,2,291,2
+61,Biggenden Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+61,Biggenden Hospital,SEP 2022,2,19,-10,0,95,58,91,95,0,0,0,0
+61,Biggenden Hospital,SEP 2022,3,69,41,0,99,61,100,99,0,0,0,0
+61,Biggenden Hospital,SEP 2022,4,125,-20,0,100,22,96,98,0,0,0,0
+61,Biggenden Hospital,SEP 2022,5,88,-13,0,100,2,100,100,0,0,0,0
+61,Biggenden Hospital,SEP 2022,ALL,301,-9,0,99,27,98,99,0,0,0,0
+62,Bundaberg Hospital,SEP 2022,1,35,0,0,100,71,32,29,0,0,0,0
+62,Bundaberg Hospital,SEP 2022,2,1931,14,20,30,40,15,26,85,4,22,1
+62,Bundaberg Hospital,SEP 2022,3,5651,4,47,36,26,10,35,315,6,339,6
+62,Bundaberg Hospital,SEP 2022,4,3741,-22,66,47,9,11,63,178,5,473,13
+62,Bundaberg Hospital,SEP 2022,5,271,-57,46,79,4,30,82,14,5,50,18
+62,Bundaberg Hospital,SEP 2022,ALL,11629,-8,45,39,22,12,44,592,5,884,8
+63,Cherbourg Hospital,SEP 2022,1,2,-50,0,100,50,0,50,0,0,0,0
+63,Cherbourg Hospital,SEP 2022,2,51,9,0,92,37,79,78,0,0,0,0
+63,Cherbourg Hospital,SEP 2022,3,216,-30,5,87,25,76,85,9,4,13,6
+63,Cherbourg Hospital,SEP 2022,4,578,-1,9,94,8,81,94,8,1,32,6
+63,Cherbourg Hospital,SEP 2022,5,515,24,9,98,3,77,95,1,0,60,12
+63,Cherbourg Hospital,SEP 2022,ALL,1362,0,7,94,10,78,92,18,1,105,8
+64,Childers Hospital,SEP 2022,1,1,-75,0,100,0,-,100,0,0,0,0
+64,Childers Hospital,SEP 2022,2,39,39,0,100,59,100,100,0,0,0,0
+64,Childers Hospital,SEP 2022,3,139,-29,0,96,30,93,97,0,0,0,0
+64,Childers Hospital,SEP 2022,4,341,-7,0,99,9,93,99,2,1,4,1
+64,Childers Hospital,SEP 2022,5,198,8,0,100,1,100,100,0,0,11,6
+64,Childers Hospital,SEP 2022,ALL,718,-8,0,99,14,95,99,2,0,15,2
+65,Eidsvold Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+65,Eidsvold Hospital,SEP 2022,2,16,-30,0,94,88,100,100,0,0,0,0
+65,Eidsvold Hospital,SEP 2022,3,40,33,0,98,43,100,100,0,0,0,0
+65,Eidsvold Hospital,SEP 2022,4,44,-10,0,100,14,100,100,0,0,2,5
+65,Eidsvold Hospital,SEP 2022,5,34,17,0,100,6,100,100,0,0,0,0
+65,Eidsvold Hospital,SEP 2022,ALL,134,2,0,98,29,100,100,0,0,2,1
+66,Gayndah Hospital,SEP 2022,1,5,150,0,100,60,100,80,0,0,0,0
+66,Gayndah Hospital,SEP 2022,2,50,100,0,100,72,100,96,0,0,0,0
+66,Gayndah Hospital,SEP 2022,3,109,-5,0,98,44,96,94,2,2,1,1
+66,Gayndah Hospital,SEP 2022,4,200,38,0,100,20,93,97,2,1,7,4
+66,Gayndah Hospital,SEP 2022,5,161,9,0,100,6,89,98,0,0,3,2
+66,Gayndah Hospital,SEP 2022,ALL,525,21,0,100,26,96,96,4,1,11,2
+67,Gin Gin Hospital,SEP 2022,1,1,-50,0,100,0,-,100,0,0,0,0
+67,Gin Gin Hospital,SEP 2022,2,30,67,0,97,57,100,100,1,3,0,0
+67,Gin Gin Hospital,SEP 2022,3,163,16,1,92,48,100,99,1,1,1,1
+67,Gin Gin Hospital,SEP 2022,4,315,-7,5,95,11,94,97,2,1,6,2
+67,Gin Gin Hospital,SEP 2022,5,310,-4,10,99,3,90,98,0,0,13,4
+67,Gin Gin Hospital,SEP 2022,ALL,819,0,5,96,17,98,98,4,0,20,2
+68,Gympie Hospital,SEP 2022,1,25,-26,0,100,32,50,40,0,0,0,0
+68,Gympie Hospital,SEP 2022,2,1118,-1,7,71,42,42,53,11,1,1,0
+68,Gympie Hospital,SEP 2022,3,3427,5,28,53,23,32,62,83,2,118,3
+68,Gympie Hospital,SEP 2022,4,3127,-5,32,68,6,40,84,98,3,221,7
+68,Gympie Hospital,SEP 2022,5,319,-33,20,96,2,80,97,10,3,24,8
+68,Gympie Hospital,SEP 2022,ALL,8016,-2,23,63,18,36,71,202,3,364,5
+69,Hervey Bay Hospital,SEP 2022,1,78,16,0,100,56,30,35,2,3,0,0
+69,Hervey Bay Hospital,SEP 2022,2,1501,-3,5,78,53,28,36,50,3,5,0
+69,Hervey Bay Hospital,SEP 2022,3,4082,-8,39,43,37,19,36,166,4,186,5
+69,Hervey Bay Hospital,SEP 2022,4,4001,-19,58,51,17,19,53,181,5,478,12
+69,Hervey Bay Hospital,SEP 2022,5,425,-42,44,79,7,33,72,18,4,58,14
+69,Hervey Bay Hospital,SEP 2022,ALL,10087,-14,32,54,31,21,44,417,4,727,7
+70,Kingaroy Hospital,SEP 2022,1,52,100,0,100,40,14,25,0,0,0,0
+70,Kingaroy Hospital,SEP 2022,2,645,21,14,43,38,36,43,10,2,9,1
+70,Kingaroy Hospital,SEP 2022,3,1810,7,37,44,21,26,57,26,1,111,6
+70,Kingaroy Hospital,SEP 2022,4,2085,12,57,53,8,34,75,11,1,246,12
+70,Kingaroy Hospital,SEP 2022,5,932,-45,54,80,3,69,89,1,0,112,12
+70,Kingaroy Hospital,SEP 2022,ALL,5524,-5,40,53,15,32,67,48,1,478,9
+71,Maryborough Hospital,SEP 2022,1,30,-19,0,100,10,67,57,1,3,0,0
+71,Maryborough Hospital,SEP 2022,2,893,5,7,76,3,10,39,22,2,1,0
+71,Maryborough Hospital,SEP 2022,3,2213,0,41,41,4,5,50,68,3,78,4
+71,Maryborough Hospital,SEP 2022,4,2397,-18,72,44,2,4,69,116,5,262,11
+71,Maryborough Hospital,SEP 2022,5,285,-27,45,71,2,14,78,16,6,45,16
+71,Maryborough Hospital,SEP 2022,ALL,5818,-9,39,50,3,7,58,223,4,386,7
+72,Monto Hospital,SEP 2022,1,1,0,0,100,100,100,100,0,0,0,0
+72,Monto Hospital,SEP 2022,2,19,-14,0,100,58,100,100,0,0,0,0
+72,Monto Hospital,SEP 2022,3,59,2,0,93,54,100,100,0,0,1,2
+72,Monto Hospital,SEP 2022,4,151,-19,0,99,16,100,99,0,0,2,1
+72,Monto Hospital,SEP 2022,5,52,-40,0,100,8,100,100,0,0,0,0
+72,Monto Hospital,SEP 2022,ALL,282,-20,0,98,26,100,99,0,0,3,1
+74,Mundubbera Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+74,Mundubbera Hospital,SEP 2022,2,9,-31,0,100,67,100,100,0,0,0,0
+74,Mundubbera Hospital,SEP 2022,3,64,-14,0,100,34,100,100,1,2,0,0
+74,Mundubbera Hospital,SEP 2022,4,108,24,0,100,6,100,100,0,0,0,0
+74,Mundubbera Hospital,SEP 2022,5,37,48,0,100,0,-,100,0,0,0,0
+74,Mundubbera Hospital,SEP 2022,ALL,218,10,0,100,16,100,100,1,0,0,0
+75,Murgon Hospital,SEP 2022,1,2,0,0,100,0,-,100,0,0,0,0
+75,Murgon Hospital,SEP 2022,2,60,-2,0,92,38,87,90,1,2,0,0
+75,Murgon Hospital,SEP 2022,3,199,-21,5,86,29,88,92,1,1,2,1
+75,Murgon Hospital,SEP 2022,4,554,7,11,92,10,85,94,5,1,28,5
+75,Murgon Hospital,SEP 2022,5,212,-50,6,99,3,100,100,0,0,4,2
+75,Murgon Hospital,SEP 2022,ALL,1027,-18,5,92,14,87,95,7,1,34,3
+76,Nanango Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+76,Nanango Hospital,SEP 2022,2,62,24,0,81,15,100,87,3,5,1,2
+76,Nanango Hospital,SEP 2022,3,71,-9,5,87,3,100,90,3,4,2,3
+76,Nanango Hospital,SEP 2022,4,337,0,7,91,5,88,96,1,0,6,2
+76,Nanango Hospital,SEP 2022,5,441,-58,10,98,1,100,98,1,0,12,3
+76,Nanango Hospital,SEP 2022,ALL,911,-40,6,93,4,94,96,8,1,21,2
+91,Chinchilla Hospital,SEP 2022,1,5,-17,0,100,40,100,100,0,0,0,0
+91,Chinchilla Hospital,SEP 2022,2,89,-7,0,88,53,100,92,1,1,0,0
+91,Chinchilla Hospital,SEP 2022,3,317,-12,1,96,38,94,94,3,1,3,1
+91,Chinchilla Hospital,SEP 2022,4,749,-15,2,99,9,96,98,1,0,16,2
+91,Chinchilla Hospital,SEP 2022,5,958,-25,1,100,2,100,100,3,0,14,1
+91,Chinchilla Hospital,SEP 2022,ALL,2118,-19,1,98,12,96,98,8,0,33,2
+92,Dalby Hospital,SEP 2022,1,10,-23,0,100,20,100,80,0,0,0,0
+92,Dalby Hospital,SEP 2022,2,348,13,10,54,48,87,78,3,1,4,1
+92,Dalby Hospital,SEP 2022,3,1141,5,34,46,29,76,80,11,1,33,3
+92,Dalby Hospital,SEP 2022,4,1516,-2,57,52,9,73,84,4,0,171,11
+92,Dalby Hospital,SEP 2022,5,635,24,34,83,2,92,91,1,0,70,11
+92,Dalby Hospital,SEP 2022,ALL,3650,5,38,55,18,79,83,19,1,278,8
+93,Goondiwindi Hospital,SEP 2022,1,10,150,0,100,30,100,80,0,0,0,0
+93,Goondiwindi Hospital,SEP 2022,2,126,7,0,96,50,78,82,1,1,1,1
+93,Goondiwindi Hospital,SEP 2022,3,480,5,0,96,26,76,89,5,1,4,1
+93,Goondiwindi Hospital,SEP 2022,4,1007,13,0,97,9,85,96,4,0,33,3
+93,Goondiwindi Hospital,SEP 2022,5,680,-75,0,100,3,82,97,2,0,37,5
+93,Goondiwindi Hospital,SEP 2022,ALL,2303,-45,0,97,13,80,94,12,1,75,3
+95,Jandowae Hospital,SEP 2022,1,1,0,0,100,0,-,100,0,0,0,0
+95,Jandowae Hospital,SEP 2022,2,13,-7,0,92,62,100,100,0,0,0,0
+95,Jandowae Hospital,SEP 2022,3,81,76,0,98,27,100,100,0,0,1,1
+95,Jandowae Hospital,SEP 2022,4,119,1,0,97,10,92,97,0,0,0,0
+95,Jandowae Hospital,SEP 2022,5,145,-15,0,100,5,100,99,0,0,1,1
+95,Jandowae Hospital,SEP 2022,ALL,359,3,0,98,14,98,99,0,0,2,1
+97,Miles Hospital,SEP 2022,1,3,200,0,100,100,100,100,0,0,0,0
+97,Miles Hospital,SEP 2022,2,37,-5,1,89,49,100,100,0,0,0,0
+97,Miles Hospital,SEP 2022,3,114,-12,1,94,46,94,94,1,1,1,1
+97,Miles Hospital,SEP 2022,4,238,23,3,97,18,93,98,0,0,5,2
+97,Miles Hospital,SEP 2022,5,559,-28,5,98,6,100,99,0,0,2,0
+97,Miles Hospital,SEP 2022,ALL,951,-17,5,97,16,96,98,1,0,8,1
+98,Millmerran Hospital,SEP 2022,1,6,200,0,100,50,67,50,0,0,0,0
+98,Millmerran Hospital,SEP 2022,2,50,233,0,92,34,82,84,1,2,1,2
+98,Millmerran Hospital,SEP 2022,3,137,-20,0,97,31,100,94,2,1,1,1
+98,Millmerran Hospital,SEP 2022,4,232,-13,2,99,10,91,95,1,0,1,0
+98,Millmerran Hospital,SEP 2022,5,178,-25,4,100,1,100,99,1,1,2,1
+98,Millmerran Hospital,SEP 2022,ALL,603,-13,1,98,15,93,95,5,1,5,1
+99,Oakey Hospital,SEP 2022,1,1,-67,0,100,0,-,100,0,0,0,0
+99,Oakey Hospital,SEP 2022,2,31,-31,0,87,10,67,77,0,0,0,0
+99,Oakey Hospital,SEP 2022,3,174,6,1,92,16,86,90,6,3,2,1
+99,Oakey Hospital,SEP 2022,4,321,29,5,95,9,83,94,6,2,3,1
+99,Oakey Hospital,SEP 2022,5,107,-22,5,98,3,100,98,0,0,2,2
+99,Oakey Hospital,SEP 2022,ALL,634,6,5,94,10,84,93,12,2,7,1
+100,Stanthorpe Hospital,SEP 2022,1,5,25,0,100,40,50,40,0,0,0,0
+100,Stanthorpe Hospital,SEP 2022,2,207,-23,2,85,48,82,86,0,0,0,0
+100,Stanthorpe Hospital,SEP 2022,3,577,-1,5,91,28,78,86,6,1,9,2
+100,Stanthorpe Hospital,SEP 2022,4,555,-5,5,95,8,66,94,0,0,23,4
+100,Stanthorpe Hospital,SEP 2022,5,599,-60,2,99,3,88,98,1,0,21,4
+100,Stanthorpe Hospital,SEP 2022,ALL,1943,-34,3,94,17,78,92,7,0,53,3
+101,Tara Hospital,SEP 2022,1,1,-80,0,100,100,100,100,0,0,0,0
+101,Tara Hospital,SEP 2022,2,54,69,0,96,50,96,93,1,2,0,0
+101,Tara Hospital,SEP 2022,3,173,30,0,96,31,89,90,3,2,3,2
+101,Tara Hospital,SEP 2022,4,365,76,0,99,7,93,97,4,1,2,1
+101,Tara Hospital,SEP 2022,5,518,4,2,100,2,88,99,1,0,5,1
+101,Tara Hospital,SEP 2022,ALL,1111,27,0,99,10,91,97,9,1,10,1
+102,Taroom Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+102,Taroom Hospital,SEP 2022,2,20,11,0,100,80,100,100,0,0,0,0
+102,Taroom Hospital,SEP 2022,3,64,39,0,100,41,96,95,0,0,0,0
+102,Taroom Hospital,SEP 2022,4,103,58,0,100,18,100,100,0,0,1,1
+102,Taroom Hospital,SEP 2022,5,402,16,0,100,1,100,100,0,0,1,0
+102,Taroom Hospital,SEP 2022,ALL,589,23,0,100,11,98,99,0,0,2,0
+103,Texas Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+103,Texas Hospital,SEP 2022,2,12,-14,0,92,17,50,42,0,0,0,0
+103,Texas Hospital,SEP 2022,3,55,2,1,93,24,85,75,0,0,0,0
+103,Texas Hospital,SEP 2022,4,104,12,0,97,13,93,92,1,1,0,0
+103,Texas Hospital,SEP 2022,5,206,-37,3,98,2,100,98,0,0,0,0
+103,Texas Hospital,SEP 2022,ALL,377,-23,0,97,9,88,91,1,0,0,0
+104,Toowoomba Hospital,SEP 2022,1,161,18,0,100,70,24,30,1,1,0,0
+104,Toowoomba Hospital,SEP 2022,2,2995,5,8,68,64,47,52,56,2,5,0
+104,Toowoomba Hospital,SEP 2022,3,9126,2,30,51,43,47,54,782,9,329,4
+104,Toowoomba Hospital,SEP 2022,4,3093,-13,31,74,13,53,73,361,12,205,7
+104,Toowoomba Hospital,SEP 2022,5,289,-22,23,88,4,58,84,44,15,36,12
+104,Toowoomba Hospital,SEP 2022,ALL,15664,-1,23,60,41,47,57,1244,8,575,4
+105,Warwick Hospital,SEP 2022,1,22,-8,0,100,50,36,32,0,0,0,0
+105,Warwick Hospital,SEP 2022,2,598,17,9,58,52,58,62,1,0,3,1
+105,Warwick Hospital,SEP 2022,3,1700,8,20,66,27,50,73,8,0,33,2
+105,Warwick Hospital,SEP 2022,4,2135,3,27,74,8,55,90,7,0,102,5
+105,Warwick Hospital,SEP 2022,5,756,-42,18,96,3,84,97,1,0,32,4
+105,Warwick Hospital,SEP 2022,ALL,5211,-5,19,72,19,54,82,17,0,170,3
+106,Wandoan Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+106,Wandoan Hospital,SEP 2022,2,1,0,2,100,0,-,100,0,0,0,0
+106,Wandoan Hospital,SEP 2022,3,1,0,0,100,0,-,100,0,0,0,0
+106,Wandoan Hospital,SEP 2022,4,42,320,0,100,0,-,100,0,0,0,0
+106,Wandoan Hospital,SEP 2022,5,123,-36,0,100,0,-,100,0,0,1,1
+106,Wandoan Hospital,SEP 2022,ALL,167,-17,0,100,0,-,100,0,0,1,1
+112,Charleville Hospital,SEP 2022,1,2,-60,1,100,100,100,100,0,0,0,0
+112,Charleville Hospital,SEP 2022,2,69,-19,0,99,43,77,77,2,3,2,3
+112,Charleville Hospital,SEP 2022,3,332,-11,0,99,32,84,89,1,0,3,1
+112,Charleville Hospital,SEP 2022,4,564,4,0,99,10,86,95,0,0,12,2
+112,Charleville Hospital,SEP 2022,5,288,-29,0,100,2,100,96,0,0,19,7
+112,Charleville Hospital,SEP 2022,ALL,1255,-11,0,99,16,84,93,3,0,36,3
+113,Cunnamulla Hospital,SEP 2022,1,1,0,0,100,0,-,0,0,0,0,0
+113,Cunnamulla Hospital,SEP 2022,2,25,39,0,100,36,100,88,0,0,0,0
+113,Cunnamulla Hospital,SEP 2022,3,84,40,0,98,26,73,87,1,1,0,0
+113,Cunnamulla Hospital,SEP 2022,4,185,3,0,99,8,86,91,1,1,5,3
+113,Cunnamulla Hospital,SEP 2022,5,119,-64,0,100,3,100,97,0,0,1,1
+113,Cunnamulla Hospital,SEP 2022,ALL,414,-30,0,99,12,83,92,2,0,6,1
+114,Dirranbandi Hospital,SEP 2022,1,1,0,0,100,100,100,100,0,0,0,0
+114,Dirranbandi Hospital,SEP 2022,2,12,0,0,100,50,100,83,0,0,0,0
+114,Dirranbandi Hospital,SEP 2022,3,51,11,0,98,37,89,90,1,2,1,2
+114,Dirranbandi Hospital,SEP 2022,4,108,-9,0,100,5,100,99,0,0,3,3
+114,Dirranbandi Hospital,SEP 2022,5,96,-22,0,100,0,-,99,1,1,1,1
+114,Dirranbandi Hospital,SEP 2022,ALL,268,-11,0,100,12,94,97,2,1,5,2
+116,Mitchell Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+116,Mitchell Hospital,SEP 2022,2,33,3,0,100,61,100,100,2,6,0,0
+116,Mitchell Hospital,SEP 2022,3,66,-20,0,100,55,100,97,0,0,1,2
+116,Mitchell Hospital,SEP 2022,4,101,16,0,99,12,100,99,2,2,1,1
+116,Mitchell Hospital,SEP 2022,5,89,-20,0,100,7,100,100,1,1,5,6
+116,Mitchell Hospital,SEP 2022,ALL,289,-8,0,100,26,100,99,5,2,7,2
+117,Mungindi Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+117,Mungindi Hospital,SEP 2022,2,11,120,0,100,55,100,91,0,0,0,0
+117,Mungindi Hospital,SEP 2022,3,43,65,0,100,28,92,88,0,0,0,0
+117,Mungindi Hospital,SEP 2022,4,110,116,0,100,13,93,97,0,0,0,0
+117,Mungindi Hospital,SEP 2022,5,68,-42,0,100,1,100,96,0,0,0,0
+117,Mungindi Hospital,SEP 2022,ALL,232,15,0,100,14,94,95,0,0,0,0
+118,Quilpie Hospital,SEP 2022,1,1,0,0,100,100,0,0,0,0,0,0
+118,Quilpie Hospital,SEP 2022,2,18,-28,0,100,39,100,78,0,0,0,0
+118,Quilpie Hospital,SEP 2022,3,53,20,0,98,11,100,92,0,0,0,0
+118,Quilpie Hospital,SEP 2022,4,92,7,0,99,1,0,97,1,1,3,3
+118,Quilpie Hospital,SEP 2022,5,81,-84,0,100,1,0,96,0,0,0,0
+118,Quilpie Hospital,SEP 2022,ALL,245,-63,0,99,7,81,94,1,0,3,1
+119,Roma Hospital,SEP 2022,1,10,67,0,100,50,60,40,0,0,0,0
+119,Roma Hospital,SEP 2022,2,299,50,3,100,39,47,64,8,3,2,1
+119,Roma Hospital,SEP 2022,3,830,17,8,97,23,53,77,11,1,8,1
+119,Roma Hospital,SEP 2022,4,1196,18,15,95,6,46,87,19,2,61,5
+119,Roma Hospital,SEP 2022,5,384,-2,16,98,3,75,94,5,1,34,9
+119,Roma Hospital,SEP 2022,ALL,2719,17,10,97,14,51,82,43,2,105,4
+120,St George Hospital,SEP 2022,1,3,-25,0,100,67,100,100,0,0,0,0
+120,St George Hospital,SEP 2022,2,49,44,0,100,59,97,98,0,0,0,0
+120,St George Hospital,SEP 2022,3,171,10,0,100,36,98,97,1,1,3,2
+120,St George Hospital,SEP 2022,4,465,16,1,100,19,97,98,5,1,2,0
+120,St George Hospital,SEP 2022,5,534,-30,1,100,5,96,99,1,0,2,0
+120,St George Hospital,SEP 2022,ALL,1222,-10,1,100,17,97,99,7,1,7,1
+121,Surat Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+121,Surat Hospital,SEP 2022,2,13,0,0,100,77,100,92,0,0,0,0
+121,Surat Hospital,SEP 2022,3,30,-47,2,100,17,80,80,0,0,0,0
+121,Surat Hospital,SEP 2022,4,76,-14,0,99,11,88,96,1,1,1,1
+121,Surat Hospital,SEP 2022,5,89,-81,0,100,2,50,96,0,0,1,1
+121,Surat Hospital,SEP 2022,ALL,208,-67,0,99,12,88,93,1,0,2,1
+133,Biloela Hospital,SEP 2022,1,1,-75,2,100,100,100,100,0,0,0,0
+133,Biloela Hospital,SEP 2022,2,92,-20,3,86,46,81,79,3,3,0,0
+133,Biloela Hospital,SEP 2022,3,411,0,5,84,26,89,89,3,1,1,0
+133,Biloela Hospital,SEP 2022,4,880,14,13,88,10,85,94,9,1,32,4
+133,Biloela Hospital,SEP 2022,5,419,-14,10,98,4,82,98,2,0,16,4
+133,Biloela Hospital,SEP 2022,ALL,1803,1,9,89,14,86,93,17,1,49,3
+134,Blackwater Hospital,SEP 2022,1,3,0,0,100,0,-,0,0,0,0,0
+134,Blackwater Hospital,SEP 2022,2,105,11,0,99,10,60,66,7,7,1,1
+134,Blackwater Hospital,SEP 2022,3,341,-5,0,99,7,63,85,6,2,8,2
+134,Blackwater Hospital,SEP 2022,4,670,35,2,99,1,100,97,4,1,14,2
+134,Blackwater Hospital,SEP 2022,5,186,79,2,100,1,100,98,0,0,7,4
+134,Blackwater Hospital,SEP 2022,ALL,1305,23,0,99,3,71,91,17,1,30,2
+135,Emerald Hospital,SEP 2022,1,22,120,0,100,68,80,68,0,0,0,0
+135,Emerald Hospital,SEP 2022,2,408,4,5,81,50,79,77,0,0,0,0
+135,Emerald Hospital,SEP 2022,3,1320,-6,20,66,28,75,84,16,1,37,3
+135,Emerald Hospital,SEP 2022,4,1792,6,42,62,6,77,86,11,1,146,8
+135,Emerald Hospital,SEP 2022,5,596,-25,30,78,3,65,86,1,0,85,14
+135,Emerald Hospital,SEP 2022,ALL,4138,-4,23,67,18,76,84,28,1,268,6
+136,Gladstone Hospital,SEP 2022,1,46,-25,0,100,70,25,26,0,0,0,0
+136,Gladstone Hospital,SEP 2022,2,1027,-10,5,78,40,41,53,22,2,2,0
+136,Gladstone Hospital,SEP 2022,3,3386,-9,15,77,23,28,62,152,4,63,2
+136,Gladstone Hospital,SEP 2022,4,3958,3,15,90,6,35,78,257,6,160,4
+136,Gladstone Hospital,SEP 2022,5,506,-19,17,94,2,58,90,12,2,42,8
+136,Gladstone Hospital,SEP 2022,ALL,8923,-5,13,84,17,33,69,443,5,267,3
+139,Mount Morgan Hospital,SEP 2022,1,1,-50,0,100,0,-,100,0,0,0,0
+139,Mount Morgan Hospital,SEP 2022,2,97,37,0,93,4,100,70,2,2,1,1
+139,Mount Morgan Hospital,SEP 2022,3,353,13,0,92,7,74,86,15,4,2,1
+139,Mount Morgan Hospital,SEP 2022,4,281,10,3,98,4,100,96,2,1,0,0
+139,Mount Morgan Hospital,SEP 2022,5,80,-75,0,100,0,-,94,0,0,0,0
+139,Mount Morgan Hospital,SEP 2022,ALL,812,-15,0,95,5,84,89,19,2,3,0
+140,Moura Hospital,SEP 2022,1,1,0,0,100,0,-,100,0,0,0,0
+140,Moura Hospital,SEP 2022,2,39,11,0,95,54,90,92,0,0,0,0
+140,Moura Hospital,SEP 2022,3,120,-8,0,99,25,93,98,3,3,1,1
+140,Moura Hospital,SEP 2022,4,185,-19,0,100,5,89,98,2,1,2,1
+140,Moura Hospital,SEP 2022,5,254,-44,0,99,0,-,100,0,0,3,1
+140,Moura Hospital,SEP 2022,ALL,599,-30,0,99,10,92,98,5,1,6,1
+141,Rockhampton Hospital,SEP 2022,1,72,13,0,100,74,34,36,2,3,0,0
+141,Rockhampton Hospital,SEP 2022,2,2158,-7,8,63,46,30,46,62,3,10,0
+141,Rockhampton Hospital,SEP 2022,3,6000,-8,25,57,30,26,53,228,4,183,3
+141,Rockhampton Hospital,SEP 2022,4,4504,-4,30,71,10,28,73,165,4,286,6
+141,Rockhampton Hospital,SEP 2022,5,439,6,23,93,6,54,89,12,3,41,9
+141,Rockhampton Hospital,SEP 2022,ALL,13173,-6,21,64,25,28,60,469,4,520,4
+142,Springsure Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+142,Springsure Hospital,SEP 2022,2,15,-25,0,73,20,100,93,1,7,0,0
+142,Springsure Hospital,SEP 2022,3,85,-21,0,95,13,91,91,2,2,1,1
+142,Springsure Hospital,SEP 2022,4,128,-9,0,99,3,100,99,0,0,4,3
+142,Springsure Hospital,SEP 2022,5,110,-47,0,100,5,100,99,0,0,0,0
+142,Springsure Hospital,SEP 2022,ALL,338,-29,0,97,7,96,97,3,1,5,1
+144,Capricorn Coast Hospital,SEP 2022,1,7,0,0,100,29,100,86,0,0,0,0
+144,Capricorn Coast Hospital,SEP 2022,2,402,-16,10,52,15,49,49,5,1,4,1
+144,Capricorn Coast Hospital,SEP 2022,3,1718,-10,22,61,9,27,66,27,2,76,4
+144,Capricorn Coast Hospital,SEP 2022,4,1896,-22,21,77,2,37,86,18,1,145,8
+144,Capricorn Coast Hospital,SEP 2022,5,306,-23,14,91,1,50,93,0,0,29,9
+144,Capricorn Coast Hospital,SEP 2022,ALL,4329,-17,19,69,6,34,75,50,1,254,6
+145,Woorabinda Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+145,Woorabinda Hospital,SEP 2022,2,32,-54,0,100,0,-,78,3,9,0,0
+145,Woorabinda Hospital,SEP 2022,3,327,13,0,97,10,88,90,8,2,7,2
+145,Woorabinda Hospital,SEP 2022,4,118,15,0,100,4,80,97,1,1,1,1
+145,Woorabinda Hospital,SEP 2022,5,309,80,0,100,0,100,99,0,0,2,1
+145,Woorabinda Hospital,SEP 2022,ALL,786,24,0,99,5,87,94,12,2,10,1
+152,Barcaldine Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+152,Barcaldine Hospital,SEP 2022,2,48,-19,0,94,58,93,90,1,2,1,2
+152,Barcaldine Hospital,SEP 2022,3,130,-5,0,98,36,89,94,1,1,1,1
+152,Barcaldine Hospital,SEP 2022,4,194,5,0,99,9,76,92,1,1,7,4
+152,Barcaldine Hospital,SEP 2022,5,112,38,0,100,1,100,98,0,0,7,6
+152,Barcaldine Hospital,SEP 2022,ALL,484,5,0,98,19,88,94,3,1,16,3
+153,Blackall Hospital,SEP 2022,1,2,100,0,100,50,100,100,0,0,0,0
+153,Blackall Hospital,SEP 2022,2,34,-42,0,97,68,96,85,0,0,0,0
+153,Blackall Hospital,SEP 2022,3,81,-38,0,99,52,95,95,0,0,0,0
+153,Blackall Hospital,SEP 2022,4,144,-13,0,100,16,100,97,0,0,1,1
+153,Blackall Hospital,SEP 2022,5,119,-6,0,100,7,100,100,0,0,0,0
+153,Blackall Hospital,SEP 2022,ALL,380,-21,0,99,26,97,97,0,0,1,0
+156,Longreach Hospital,SEP 2022,1,2,0,0,100,100,50,50,0,0,0,0
+156,Longreach Hospital,SEP 2022,2,142,202,0,96,49,75,75,1,1,0,0
+156,Longreach Hospital,SEP 2022,3,366,65,3,96,23,64,80,3,1,5,1
+156,Longreach Hospital,SEP 2022,4,537,47,8,98,8,73,93,2,0,16,3
+156,Longreach Hospital,SEP 2022,5,453,-37,7,99,3,100,98,0,0,15,3
+156,Longreach Hospital,SEP 2022,ALL,1500,10,5,97,14,72,90,6,0,36,2
+159,Winton Hospital,SEP 2022,1,1,-50,0,100,0,-,100,0,0,0,0
+159,Winton Hospital,SEP 2022,2,27,-16,0,93,59,75,81,0,0,0,0
+159,Winton Hospital,SEP 2022,3,92,3,0,90,33,77,88,1,1,0,0
+159,Winton Hospital,SEP 2022,4,139,10,4,94,12,69,91,0,0,2,1
+159,Winton Hospital,SEP 2022,5,120,-21,3,99,3,67,97,0,0,0,0
+159,Winton Hospital,SEP 2022,ALL,379,-5,1,95,17,74,91,1,0,2,1
+171,Clermont Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+171,Clermont Hospital,SEP 2022,2,55,10,0,84,38,95,80,1,2,0,0
+171,Clermont Hospital,SEP 2022,3,204,46,0,95,24,81,87,1,0,1,0
+171,Clermont Hospital,SEP 2022,4,462,24,0,98,5,82,94,1,0,6,1
+171,Clermont Hospital,SEP 2022,5,553,-6,0,99,0,100,98,1,0,15,3
+171,Clermont Hospital,SEP 2022,ALL,1274,11,0,97,7,85,94,4,0,22,2
+172,Mackay Base Hospital,SEP 2022,1,81,-7,1,100,83,51,52,2,2,0,0
+172,Mackay Base Hospital,SEP 2022,2,2868,10,8,97,60,26,39,77,3,6,0
+172,Mackay Base Hospital,SEP 2022,3,6525,-5,15,81,38,23,49,400,6,225,3
+172,Mackay Base Hospital,SEP 2022,4,3024,-24,22,90,12,30,77,172,6,169,6
+172,Mackay Base Hospital,SEP 2022,5,404,-36,16,99,4,44,91,24,6,25,6
+172,Mackay Base Hospital,SEP 2022,ALL,12902,-9,11,87,36,25,55,675,5,425,3
+173,Moranbah Hospital,SEP 2022,1,5,67,0,100,40,100,40,0,0,0,0
+173,Moranbah Hospital,SEP 2022,2,155,46,0,97,16,80,74,8,5,2,1
+173,Moranbah Hospital,SEP 2022,3,395,9,0,98,10,90,92,10,3,5,1
+173,Moranbah Hospital,SEP 2022,4,515,0,0,98,2,100,97,14,3,9,2
+173,Moranbah Hospital,SEP 2022,5,381,-53,0,100,1,100,99,3,1,5,1
+173,Moranbah Hospital,SEP 2022,ALL,1451,-19,0,98,5,89,93,35,2,21,1
+174,Proserpine Hospital,SEP 2022,1,21,17,0,100,57,50,38,0,0,0,0
+174,Proserpine Hospital,SEP 2022,2,473,15,4,89,34,33,57,4,1,3,1
+174,Proserpine Hospital,SEP 2022,3,1421,7,12,85,19,30,73,8,1,17,1
+174,Proserpine Hospital,SEP 2022,4,1902,-18,16,87,4,39,91,6,0,56,3
+174,Proserpine Hospital,SEP 2022,5,696,-47,16,95,0,67,97,3,0,48,7
+174,Proserpine Hospital,SEP 2022,ALL,4513,-16,12,88,12,33,82,21,0,124,3
+175,Sarina Hospital,SEP 2022,1,1,0,0,100,0,-,100,0,0,0,0
+175,Sarina Hospital,SEP 2022,2,101,-5,0,88,40,95,96,0,0,0,0
+175,Sarina Hospital,SEP 2022,3,362,-14,5,89,11,92,96,2,1,2,1
+175,Sarina Hospital,SEP 2022,4,469,-42,5,97,4,100,99,3,1,6,1
+175,Sarina Hospital,SEP 2022,5,293,-8,10,99,1,100,99,1,0,7,2
+175,Sarina Hospital,SEP 2022,ALL,1226,-26,5,94,8,95,98,6,0,15,1
+176,Dysart Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+176,Dysart Hospital,SEP 2022,2,61,65,0,97,38,87,79,1,2,1,2
+176,Dysart Hospital,SEP 2022,3,182,2,0,97,29,90,91,0,0,2,1
+176,Dysart Hospital,SEP 2022,4,247,-2,0,99,8,100,98,2,1,5,2
+176,Dysart Hospital,SEP 2022,5,106,-66,0,100,8,89,98,0,0,3,3
+176,Dysart Hospital,SEP 2022,ALL,596,-24,0,98,17,91,94,3,1,11,2
+191,Ayr Hospital,SEP 2022,1,11,-42,0,100,18,100,100,0,0,0,0
+191,Ayr Hospital,SEP 2022,2,220,9,0,98,43,76,82,1,0,0,0
+191,Ayr Hospital,SEP 2022,3,946,9,0,94,24,71,87,6,1,6,1
+191,Ayr Hospital,SEP 2022,4,1589,2,0,97,5,61,95,1,0,28,2
+191,Ayr Hospital,SEP 2022,5,358,16,0,100,2,100,99,0,0,21,6
+191,Ayr Hospital,SEP 2022,ALL,3124,6,0,96,13,71,92,8,0,55,2
+192,Bowen Hospital,SEP 2022,1,12,-8,0,100,25,33,17,0,0,0,0
+192,Bowen Hospital,SEP 2022,2,198,-10,0,92,35,40,48,4,2,2,1
+192,Bowen Hospital,SEP 2022,3,929,10,0,93,17,42,72,15,2,21,2
+192,Bowen Hospital,SEP 2022,4,1755,-7,0,95,3,50,91,9,1,97,6
+192,Bowen Hospital,SEP 2022,5,374,-38,0,98,1,33,97,0,0,35,9
+192,Bowen Hospital,SEP 2022,ALL,3268,-8,0,95,9,43,83,28,1,155,5
+193,Charters Towers Hospital,SEP 2022,1,12,0,0,100,50,83,92,0,0,0,0
+193,Charters Towers Hospital,SEP 2022,2,204,-1,1,91,46,94,91,4,2,1,0
+193,Charters Towers Hospital,SEP 2022,3,581,-15,7,91,25,95,95,8,1,10,2
+193,Charters Towers Hospital,SEP 2022,4,973,-10,12,92,8,95,97,9,1,35,4
+193,Charters Towers Hospital,SEP 2022,5,466,-27,6,100,2,100,99,2,0,26,6
+193,Charters Towers Hospital,SEP 2022,ALL,2236,-15,8,93,15,94,96,23,1,72,3
+196,Ingham Hospital,SEP 2022,1,5,-17,0,100,20,100,100,0,0,0,0
+196,Ingham Hospital,SEP 2022,2,225,13,0,90,59,89,88,3,1,1,0
+196,Ingham Hospital,SEP 2022,3,707,3,1,86,40,80,86,7,1,5,1
+196,Ingham Hospital,SEP 2022,4,902,28,9,90,18,86,95,2,0,18,2
+196,Ingham Hospital,SEP 2022,5,397,-62,6,98,18,97,99,0,0,16,4
+196,Ingham Hospital,SEP 2022,ALL,2236,-15,4,90,29,86,92,12,1,40,2
+197,Joyce Palmer Health Service,SEP 2022,1,5,-17,0,100,0,-,100,0,0,0,0
+197,Joyce Palmer Health Service,SEP 2022,2,107,70,1,92,27,93,91,10,9,1,1
+197,Joyce Palmer Health Service,SEP 2022,3,485,29,2,96,23,88,93,12,2,27,6
+197,Joyce Palmer Health Service,SEP 2022,4,472,3,3,99,8,97,97,5,1,38,8
+197,Joyce Palmer Health Service,SEP 2022,5,386,-53,4,99,2,89,99,3,1,33,9
+197,Joyce Palmer Health Service,SEP 2022,ALL,1455,-16,3,97,13,91,96,30,2,99,7
+200,Townsville University Hospital,SEP 2022,1,188,-2,0,100,87,58,55,2,1,0,0
+200,Townsville University Hospital,SEP 2022,2,3318,2,4,79,52,36,49,99,3,4,0
+200,Townsville University Hospital,SEP 2022,3,12000,0,15,75,31,29,54,750,6,355,3
+200,Townsville University Hospital,SEP 2022,4,7665,-2,21,82,17,35,71,442,6,437,6
+200,Townsville University Hospital,SEP 2022,5,537,-9,24,93,7,35,87,30,6,44,8
+200,Townsville University Hospital,SEP 2022,ALL,23708,-1,14,79,30,33,60,1323,6,840,4
+201,Royal Brisbane & Women's Hospital,SEP 2022,1,159,-23,0,100,81,57,55,2,1,0,0
+201,Royal Brisbane & Women's Hospital,SEP 2022,2,3904,-2,10,51,56,32,41,123,3,38,1
+201,Royal Brisbane & Women's Hospital,SEP 2022,3,7655,-4,28,54,44,27,42,183,2,186,2
+201,Royal Brisbane & Women's Hospital,SEP 2022,4,7537,5,30,75,25,25,56,218,3,319,4
+201,Royal Brisbane & Women's Hospital,SEP 2022,5,1765,-92,28,92,7,31,77,55,3,138,8
+201,Royal Brisbane & Women's Hospital,SEP 2022,ALL,21020,-50,25,64,36,29,50,581,3,681,3
+202,Queensland Children's Hospital,SEP 2022,1,99,9,1,100,86,46,49,0,0,0,0
+202,Queensland Children's Hospital,SEP 2022,2,2746,13,7,86,61,49,59,5,0,0,0
+202,Queensland Children's Hospital,SEP 2022,3,7040,8,16,70,30,29,55,104,1,140,2
+202,Queensland Children's Hospital,SEP 2022,4,9346,6,20,80,10,26,67,243,3,512,5
+202,Queensland Children's Hospital,SEP 2022,5,1593,-5,25,92,5,58,83,23,1,94,6
+202,Queensland Children's Hospital,SEP 2022,ALL,20824,7,14,78,24,36,63,375,2,746,4
+211,Atherton Hospital,SEP 2022,1,22,29,0,100,23,40,41,0,0,0,0
+211,Atherton Hospital,SEP 2022,2,466,10,9,56,44,39,48,5,1,3,1
+211,Atherton Hospital,SEP 2022,3,1503,11,30,51,27,32,61,15,1,31,2
+211,Atherton Hospital,SEP 2022,4,2150,-1,55,52,7,41,80,5,0,195,9
+211,Atherton Hospital,SEP 2022,5,798,-8,21,88,1,67,95,1,0,65,8
+211,Atherton Hospital,SEP 2022,ALL,4939,2,32,57,16,36,73,26,1,294,6
+212,Babinda Hospital,SEP 2022,1,0,0,,-,-,-,-,0,-,0,-
+212,Babinda Hospital,SEP 2022,2,37,-5,0,100,16,100,78,0,0,0,0
+212,Babinda Hospital,SEP 2022,3,119,-11,0,100,23,85,89,1,1,0,0
+212,Babinda Hospital,SEP 2022,4,290,-10,0,99,7,89,95,2,1,13,4
+212,Babinda Hospital,SEP 2022,5,276,-32,0,99,10,96,97,1,0,8,3
+212,Babinda Hospital,SEP 2022,ALL,722,-20,0,99,11,91,94,4,1,21,3
+213,Bamaga Hospital,SEP 2022,1,2,0,0,100,50,100,100,0,0,0,0
+213,Bamaga Hospital,SEP 2022,2,106,68,3,77,48,96,93,0,0,0,0
+213,Bamaga Hospital,SEP 2022,3,327,119,10,86,27,91,95,2,1,4,1
+213,Bamaga Hospital,SEP 2022,4,633,35,15,93,5,97,100,2,0,12,2
+213,Bamaga Hospital,SEP 2022,5,385,-53,14,99,3,100,99,0,0,10,3
+213,Bamaga Hospital,SEP 2022,ALL,1453,-4,12,92,13,94,98,4,0,26,2
+214,Cairns Hospital,SEP 2022,1,300,8,0,100,84,39,39,3,1,1,0
+214,Cairns Hospital,SEP 2022,2,3965,3,7,69,55,28,38,48,1,29,1
+214,Cairns Hospital,SEP 2022,3,10028,7,18,69,38,22,43,258,3,402,4
+214,Cairns Hospital,SEP 2022,4,7088,0,22,78,16,29,65,217,3,510,7
+214,Cairns Hospital,SEP 2022,5,1046,12,23,92,5,39,83,33,3,102,10
+214,Cairns Hospital,SEP 2022,ALL,22427,4,15,73,33,26,51,559,2,1044,5
+216,Cooktown Hospital,SEP 2022,1,5,-44,0,100,40,50,60,0,0,0,0
+216,Cooktown Hospital,SEP 2022,2,178,24,0,92,55,88,85,1,1,1,1
+216,Cooktown Hospital,SEP 2022,3,386,-5,6,87,38,88,93,2,1,8,2
+216,Cooktown Hospital,SEP 2022,4,837,15,21,84,7,86,98,5,1,26,3
+216,Cooktown Hospital,SEP 2022,5,605,-12,22,96,3,94,98,1,0,25,4
+216,Cooktown Hospital,SEP 2022,ALL,2011,2,13,88,16,87,96,9,0,60,3
+222,Innisfail Hospital,SEP 2022,1,22,57,0,95,86,58,55,0,0,0,0
+222,Innisfail Hospital,SEP 2022,2,383,14,4,82,62,64,72,4,1,2,1
+222,Innisfail Hospital,SEP 2022,3,1153,-2,26,55,41,61,75,11,1,30,3
+222,Innisfail Hospital,SEP 2022,4,1970,4,54,53,12,52,80,21,1,202,10
+222,Innisfail Hospital,SEP 2022,5,853,-8,41,79,8,77,89,6,1,117,14
+222,Innisfail Hospital,SEP 2022,ALL,4381,1,32,61,23,60,79,42,1,351,8
+223,Mareeba Hospital,SEP 2022,1,48,9,0,100,40,53,69,1,2,0,0
+223,Mareeba Hospital,SEP 2022,2,583,17,7,69,37,58,71,2,0,1,0
+223,Mareeba Hospital,SEP 2022,3,1456,-13,18,74,21,58,81,12,1,10,1
+223,Mareeba Hospital,SEP 2022,4,2095,-5,26,77,4,57,94,33,2,55,3
+223,Mareeba Hospital,SEP 2022,5,1511,-3,24,95,1,80,98,29,2,46,3
+223,Mareeba Hospital,SEP 2022,ALL,5693,-4,19,80,11,58,89,77,1,112,2
+224,Mossman Hospital,SEP 2022,1,32,88,0,97,13,50,75,0,0,0,0
+224,Mossman Hospital,SEP 2022,2,412,7,7,66,33,19,46,5,1,3,1
+224,Mossman Hospital,SEP 2022,3,993,8,28,56,21,24,64,5,1,33,3
+224,Mossman Hospital,SEP 2022,4,1444,15,52,56,6,26,78,5,0,137,9
+224,Mossman Hospital,SEP 2022,5,1100,40,39,84,4,67,92,1,0,86,8
+224,Mossman Hospital,SEP 2022,ALL,3981,18,32,63,12,27,75,16,0,259,7
+226,Thursday Island Hospital,SEP 2022,1,6,50,0,100,67,50,50,0,0,0,0
+226,Thursday Island Hospital,SEP 2022,2,131,9,2,95,43,68,73,0,0,0,0
+226,Thursday Island Hospital,SEP 2022,3,250,6,5,98,30,79,84,2,1,2,1
+226,Thursday Island Hospital,SEP 2022,4,533,7,9,98,7,77,95,6,1,13,2
+226,Thursday Island Hospital,SEP 2022,5,484,-56,10,100,1,86,97,5,1,13,3
+226,Thursday Island Hospital,SEP 2022,ALL,1404,-28,6,98,13,75,91,13,1,28,2
+227,Tully Hospital,SEP 2022,1,16,129,0,100,25,75,81,0,0,0,0
+227,Tully Hospital,SEP 2022,2,205,-7,0,89,34,66,68,0,0,0,0
+227,Tully Hospital,SEP 2022,3,648,0,0,88,18,54,74,14,2,11,2
+227,Tully Hospital,SEP 2022,4,1354,16,0,82,4,41,87,29,2,76,6
+227,Tully Hospital,SEP 2022,5,379,58,16,92,1,25,93,3,1,36,10
+227,Tully Hospital,SEP 2022,ALL,2602,14,0,85,10,54,83,46,2,123,5
+228,Weipa Hospital,SEP 2022,1,6,-14,0,100,100,100,100,0,0,0,0
+228,Weipa Hospital,SEP 2022,2,139,-1,0,87,63,93,93,3,2,1,1
+228,Weipa Hospital,SEP 2022,3,354,15,12,82,38,93,93,2,1,4,1
+228,Weipa Hospital,SEP 2022,4,928,29,34,70,10,89,94,4,0,47,5
+228,Weipa Hospital,SEP 2022,5,643,-7,41,88,4,80,93,1,0,47,7
+228,Weipa Hospital,SEP 2022,ALL,2070,11,25,79,17,91,94,10,0,99,5
+243,Cloncurry Hospital,SEP 2022,1,3,0,0,100,0,-,33,0,0,0,0
+243,Cloncurry Hospital,SEP 2022,2,51,-39,1,98,57,97,96,1,2,0,0
+243,Cloncurry Hospital,SEP 2022,3,185,-40,12,87,34,90,94,1,1,2,1
+243,Cloncurry Hospital,SEP 2022,4,457,-11,15,90,12,91,95,4,1,8,2
+243,Cloncurry Hospital,SEP 2022,5,457,9,15,99,3,100,98,2,0,17,4
+243,Cloncurry Hospital,SEP 2022,ALL,1153,-13,13,93,14,92,96,8,1,27,2
+245,Julia Creek Hospital,SEP 2022,1,1,0,0,100,0,-,100,0,0,0,0
+245,Julia Creek Hospital,SEP 2022,2,9,-65,0,100,0,-,67,0,0,0,0
+245,Julia Creek Hospital,SEP 2022,3,66,14,3,88,0,-,80,1,2,0,0
+245,Julia Creek Hospital,SEP 2022,4,102,19,2,97,0,-,96,0,0,2,2
+245,Julia Creek Hospital,SEP 2022,5,234,13,2,99,0,-,99,0,0,0,0
+245,Julia Creek Hospital,SEP 2022,ALL,412,9,2,97,0,-,95,1,0,2,0
+246,Mount Isa Base Hospital,SEP 2022,1,16,-20,0,100,31,60,44,0,0,0,0
+246,Mount Isa Base Hospital,SEP 2022,2,666,-4,6,81,49,39,54,10,2,6,1
+246,Mount Isa Base Hospital,SEP 2022,3,2525,2,17,71,28,34,68,71,3,96,4
+246,Mount Isa Base Hospital,SEP 2022,4,3573,-7,34,70,8,43,86,77,2,357,10
+246,Mount Isa Base Hospital,SEP 2022,5,843,-65,23,93,3,52,96,9,1,100,12
+246,Mount Isa Base Hospital,SEP 2022,ALL,7623,-19,21,73,18,37,78,167,2,559,7
+247,Normanton Hospital,SEP 2022,1,3,-25,0,100,0,-,33,0,0,0,0
+247,Normanton Hospital,SEP 2022,2,55,34,0,100,60,91,87,3,5,0,0
+247,Normanton Hospital,SEP 2022,3,242,15,0,98,36,95,93,3,1,0,0
+247,Normanton Hospital,SEP 2022,4,258,-16,0,98,12,91,94,5,2,7,3
+247,Normanton Hospital,SEP 2022,5,176,-11,1,99,2,100,98,0,0,5,3
+247,Normanton Hospital,SEP 2022,ALL,734,-4,0,99,21,94,94,11,2,12,2
+249,Mornington Island Hospital,SEP 2022,1,1,-50,0,100,0,-,100,0,0,0,0
+249,Mornington Island Hospital,SEP 2022,2,32,-20,0,100,13,75,72,2,6,1,3
+249,Mornington Island Hospital,SEP 2022,3,230,12,3,94,10,86,82,13,6,4,2
+249,Mornington Island Hospital,SEP 2022,4,472,-34,5,98,3,85,94,11,2,7,1
+249,Mornington Island Hospital,SEP 2022,5,198,-61,2,100,1,100,96,3,2,3,2
+249,Mornington Island Hospital,SEP 2022,ALL,933,-37,3,97,4,85,91,29,3,15,2
+252,Doomadgee Hospital,SEP 2022,1,1,-50,0,100,0,-,0,0,0,0,0
+252,Doomadgee Hospital,SEP 2022,2,68,28,1,88,15,90,57,0,0,0,0
+252,Doomadgee Hospital,SEP 2022,3,338,5,4,90,13,66,79,12,4,20,6
+252,Doomadgee Hospital,SEP 2022,4,782,-20,9,93,1,64,91,13,2,47,6
+252,Doomadgee Hospital,SEP 2022,5,827,0,9,99,0,67,90,0,0,40,5
+252,Doomadgee Hospital,SEP 2022,ALL,2016,-8,7,94,3,69,88,25,1,107,5
+934,Robina Hospital,SEP 2022,1,70,0,1,100,63,43,46,1,1,0,0
+934,Robina Hospital,SEP 2022,2,2921,-31,9,58,41,39,49,127,4,15,1
+934,Robina Hospital,SEP 2022,3,8325,10,14,78,41,35,46,418,5,294,4
+934,Robina Hospital,SEP 2022,4,4053,-73,17,84,18,36,64,237,6,306,8
+934,Robina Hospital,SEP 2022,5,354,3,16,94,5,72,87,23,7,66,19
+934,Robina Hospital,SEP 2022,ALL,15723,-43,13,76,35,36,52,806,5,681,4
+936,Gold Coast University Hospital,SEP 2022,1,474,10,1,100,78,47,46,5,1,0,0
+936,Gold Coast University Hospital,SEP 2022,2,7323,1,10,53,45,25,37,210,3,69,1
+936,Gold Coast University Hospital,SEP 2022,3,14637,0,18,67,34,28,44,507,3,704,5
+936,Gold Coast University Hospital,SEP 2022,4,6994,-62,22,79,13,36,67,258,4,552,8
+936,Gold Coast University Hospital,SEP 2022,5,501,-11,22,94,5,41,81,15,3,69,14
+936,Gold Coast University Hospital,SEP 2022,ALL,29929,-27,15,67,32,28,48,995,3,1394,5
+99999,Queensland,SEP 2022,1,4532,7,0,100,74,42,44,43,1,2,0
+99999,Queensland,SEP 2022,2,91911,2,8,63,53,39,47,2390,3,456,1
+99999,Queensland,SEP 2022,3,234696,2,21,62,35,33,51,11524,5,7256,3
+99999,Queensland,SEP 2022,4,179036,-13,24,76,12,38,74,6981,4,10628,6
+99999,Queensland,SEP 2022,5,46185,-54,15,94,5,71,91,873,2,2994,6
+99999,Queensland,SEP 2022,ALL,556360,-12,17,69,28,36,61,21811,4,21336,4
